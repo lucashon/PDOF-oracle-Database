@@ -1,0 +1,167 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C012C081-101A-161A-D6E6-8B7CD38E5A1A" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_status_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Estados do ciclo de vida de uma ocorrencia.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>0F0EB527-C142-7BD1-625C-3C7E66CEDBE0</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_status" id="2C8ABE38-5D37-1D1B-1E41-B8DE6BF8B49F">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>220313F3-FDA9-44C6-5C55-11A3ECDCD1CD</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_stat_cod</notNullConstraintName>
+</Column>
+<Column name="sig_status" id="EB5B4434-A087-2646-9F9B-25EA57552812">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>4636F631-FBAA-E508-168D-3C7BD0CC5064</importedID>
+<constraintName>ck_status_ocorr_sigla</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9A03C782-C499-D3E9-0239-9E1218AA2E15</domain>
+<listOfValues>
+<valueDef value="EM_ANALISE" description=""/>
+<valueDef value="EM_ATENDIMENTO" description=""/>
+<valueDef value="ENCAMINHADA" description=""/>
+<valueDef value="REGISTRADA" description=""/>
+<valueDef value="REJEITADA" description=""/>
+<valueDef value="RESOLVIDA" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_stat_sig</notNullConstraintName>
+</Column>
+<Column name="nom_status" id="E07CA4F5-1C54-4E9B-9D4B-0A8CB6231866">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>85D8C0DC-3344-BC61-644F-FB17C7BFF4C4</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>DBD6AC13-E94D-AD23-5A9A-E7817296ACB9</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_stat_nom</notNullConstraintName>
+</Column>
+<Column name="des_status" id="CD3DF259-BD39-5472-034E-8899BD3134BD">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F3BC8505-EF1B-B8AC-325E-88622005DA99</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>6ADD5616-A40F-8B8A-00E0-BE82AAE37716</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_stat_des</notNullConstraintName>
+</Column>
+<Column name="num_status_ordem" id="43DCDA7C-3193-B2D3-CCC1-4CA1FDBD7C23">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C120C6DE-AA94-1458-23F9-36E5688068E4</importedID>
+<constraintName>ck_status_ocorr_ordem</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>076FB8C5-C797-5D67-763A-53988FD7D135</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_stat_num_ordem</notNullConstraintName>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>99</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="ind_status_final" id="11C6656A-DEEB-109E-C285-825CC7E3A7EF">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[S = estado terminal (Resolvida ou Rejeitada).]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B8073BBE-3FC9-7472-79CB-6CA7CE76A9D7</importedID>
+<constraintName>ck_status_ocorr_final</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>D50253C1-5360-D1DD-A39E-7D87797EF54E</domain>
+<listOfValues>
+<valueDef value="N" description=""/>
+<valueDef value="S" description=""/>
+</listOfValues>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_stat_ind_final</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="135B8477-15DB-659E-78F8-B7B23C68430B" name="pk_status_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>13678639-273F-8338-CCC1-DF1EFC057769</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2C8ABE38-5D37-1D1B-1E41-B8DE6BF8B49F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DFA065F0-7F1B-DC8E-7E60-A708261E0817" name="uk_status_ocorr_sigla">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>334C87EE-F2B1-EA3A-BD08-4B6D2DC7CB9E</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB5B4434-A087-2646-9F9B-25EA57552812"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="02614DDB-ECC3-3611-9122-653EB6FCF4EB" name="uk_status_ocorr_ordem">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>A09E8A88-2F2A-1ED4-3A48-A170966FDBF6</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="43DCDA7C-3193-B2D3-CCC1-4CA1FDBD7C23"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_status_ocorr_terminal" directorySegmentName="seg_0" id="08193DA0-3E50-B4F9-AB8B-1DDF0CD13288">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>1851959F-E982-8130-88F4-C56C6B867FD3</importedID>
+<rule><![CDATA[(sig_status IN ('RESOLVIDA','REJEITADA') AND ind_status_final = 'S') OR (sig_status NOT IN ('RESOLVIDA','REJEITADA') AND ind_status_final = 'N')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

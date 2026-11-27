@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B7589F4A-A48D-BEEF-24E3-760F80E3C01D" containerWithKeyObject="88AB4242-513B-8808-0C8E-5958E7BDE12C" localFKIndex="C4A3CDDA-1357-DD99-5CC5-A20759860A2D" name="fk_evidencia_provid">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>860B1335-B05C-3670-D719-4FEF73136049</importedID>
+<referredTableLongName>SCH_PDOF_001.tb_providencia</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CED7D15C-6201-5FF3-E2D3-13368BEE61E0</referredTableID>
+<keyObject>7FE3A16E-3B51-DC15-BD5E-5881AE01687A</keyObject>
+<referredKeyID>7FE3A16E-3B51-DC15-BD5E-5881AE01687A</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>cod_providencia</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

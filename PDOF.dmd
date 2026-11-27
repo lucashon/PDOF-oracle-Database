@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="PDOF" id="EB62AD2F-5417-44E3-B7AA-0246F296E02B" version="3.5">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:31:18 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>EB62AD2F-5417-44E3-B7AA-0246F296E02B</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6CF3B6FE-5D99-9348-BDDC-5005ED18085C">
+<designStoragePath>C:\validacao</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="0201FC5B-8B0F-EA6B-F6D7-677048619259">
+<designStoragePath>C:\validacao</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="3B6A949D-9217-EC06-3D56-39D8BE3CE37E">
+<designStoragePath>C:\validacao</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="FFBFBA25-632A-D78C-3F09-81853FA573D0">
+<designStoragePath>C:\modelo_pdof_fase3</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

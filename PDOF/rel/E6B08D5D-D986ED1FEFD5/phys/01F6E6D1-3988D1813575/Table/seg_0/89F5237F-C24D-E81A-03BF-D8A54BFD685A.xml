@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="tb_orgao" directorySegmentName="seg_0" id="89F5237F-C24D-E81A-03BF-D8A54BFD685A">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>A8E6A71F-6BCC-212D-932C-ABB7D12F376E</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<tableSpace>4A6ABDDC-0C5C-FC4B-4583-8AF691AB5E44</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="des_orgao_email" id="0AB2FA91-03CD-3F2B-37C3-47CC915DABC8">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="cod_orgao" id="13BCEE85-9B98-3553-BC00-EF560675E2D1">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nom_orgao" id="6348BD96-FCD8-DE9C-B7DC-03C1CE998C09">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="num_orgao_telefone" id="7E8588DF-A1F9-3B4B-3778-DB17E0D156C3">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="des_orgao_esfera" id="B284E247-58C6-F19A-717E-C236D810DD10">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<defaultValue>&apos;MUNICIPAL&apos;</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="ind_orgao_ativo" id="B8B81566-EF82-A7F0-7B24-4785C7FBA80D">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<defaultValue>&apos;S&apos;</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="sig_orgao" id="FDA75416-6C05-EA2B-7170-EB4B3176F197">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="pk_orgao" id="B275F27A-8865-1035-2C66-48AD315D3226">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<logging></logging>
+<tableSpace>1C9EDE83-9C0D-4C65-6624-4C7C4E3BEC17</tableSpace>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="uk_orgao_nome" id="3E01E968-CA53-CAC7-9737-37FBF24D44D9">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<logging></logging>
+<tableSpace>1C9EDE83-9C0D-4C65-6624-4C7C4E3BEC17</tableSpace>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="uk_orgao_sigla" id="FFE8FF52-3C5D-4A90-E8C5-6AFEB84B0496">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<logging></logging>
+<tableSpace>1C9EDE83-9C0D-4C65-6624-4C7C4E3BEC17</tableSpace>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

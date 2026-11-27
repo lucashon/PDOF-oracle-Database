@@ -1,0 +1,324 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_usuario">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Pessoa cadastrada na plataforma: cidadao, gestor municipal ou administrador. Cada pessoa possui uma conta Oracle propria, cujo nome fica em nom_usuario_login. A lotacao do gestor fica em tb_gestor_orgao.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>A1BED43D-37E9-A62D-FA20-75073B3367F9</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_usuario" id="4DEB7774-DB27-03FB-821F-10D751371B5E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>568BF8EB-3B6D-F044-1E20-9F55F07D5A89</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_cod</notNullConstraintName>
+</Column>
+<Column name="cod_perfil" id="B6E6D9EF-E0F7-63F9-955C-FE427D965A4F">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B968D10E-4128-5E4A-5824-06672E89B82C</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_cod_perfil</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="A981D81D-4D0B-4814-717C-70775337FDE0" referredColumn="9B9B07CD-9E34-6D44-33B6-A7062CC11407"/>
+</associations>
+</Column>
+<Column name="nom_usuario" id="634C579E-FA7C-5835-EE97-959B844450ED">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6903A342-9F80-41CC-3464-0792A8F4D41A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>88106256-8C8F-1786-26C2-A4760618486B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_nom</notNullConstraintName>
+</Column>
+<Column name="des_usuario_email" id="8A2BB2CD-E2DD-83BE-7173-D0850FCF5FD3">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contato principal. Armazenado sempre em minusculas (ck_usuario_email_lw) para garantir a unicidade real do e-mail.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>279750C5-7688-B424-963C-1DCA605A57A4</importedID>
+<constraintName>ck_usuario_email</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F483B0FA-F5AB-6735-5F7B-4551AEDF1131</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(des_usuario_email, &apos;^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_des_email</notNullConstraintName>
+</Column>
+<Column name="nom_usuario_login" id="09305DDC-66AB-7B17-F453-38D1304E09E2">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome da conta Oracle da pessoa, igual ao valor de USER na sessao dela. Liga a sessao do banco a linha de tb_usuario. A senha e a da conta Oracle (regida pelo profile) e nao e gravada em tabela.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>0341674D-1E12-BC96-D747-F860F64AE7DA</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>53CD9FA4-D7A6-27C5-17E9-F456855D2FE6</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_nom_login</notNullConstraintName>
+</Column>
+<Column name="num_usuario_cpf" id="2DCD45F0-FDCC-D943-9828-B91F1D43FE88">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional para o cidadao (minimizacao de dados, LGPD); obrigatorio para o gestor (tg_usuario_biu).]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>22CC7069-227A-ED0E-34B7-271F9ACF0FE6</importedID>
+<constraintName>ck_usuario_cpf</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>93EEE6C4-E717-A71A-720B-A216DCF7F198</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(num_usuario_cpf, &apos;^[0-9]{11}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="num_usuario_telefone" id="2FA78925-A917-0601-066E-C860F0964432">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: o e-mail e o contato principal.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D7383E2E-BEEC-2B7F-663B-28F82034737D</importedID>
+<constraintName>ck_usuario_telefone</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(num_usuario_telefone, &apos;^[0-9]{10,11}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dat_usuario_nascimento" id="91BF6026-6E72-186C-1522-A8F73FCDA463">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: dado demografico nao necessario ao registro.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>1CBB48A4-11DC-A373-EDD5-D8EF2766F4A6</importedID>
+<constraintName>ck_usuario_nasc</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B7EE6B33-D9CD-DB81-4983-7CBF0D8EF0E0</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="dat_usuario_nascimento &gt; DATE &apos;1900-01-01&apos;"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ind_usuario_pcd" id="6A5F2100-A76F-8A0E-5477-518147FE7720">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Autodeclaracao de deficiencia (S/N), informada pelo proprio usuario. Dado pessoal sensivel (LGPD, art. 5, II): nao aparece em nenhuma visao publica e o gestor nao tem acesso a tb_usuario.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F2904F12-2661-7360-92F4-8D7BF4395AF0</importedID>
+<constraintName>ck_usuario_pcd</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>D50253C1-5360-D1DD-A39E-7D87797EF54E</domain>
+<listOfValues>
+<valueDef value="N" description=""/>
+<valueDef value="S" description=""/>
+</listOfValues>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_ind_pcd</notNullConstraintName>
+</Column>
+<Column name="des_usuario_tipo_deficiencia" id="2A95C959-CBCA-6F60-A408-F8F079FC531D">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo somente quando ind_usuario_pcd = N; obrigatorio quando S (ck_usuario_pcd_tipo). Valores conforme a LBI, art. 2.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>341D8D89-6C4E-D039-B62D-F8DA7C85B962</importedID>
+<constraintName>ck_usuario_tipo_defic</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<listOfValues>
+<valueDef value="AUDITIVA" description=""/>
+<valueDef value="FISICA" description=""/>
+<valueDef value="INTELECTUAL" description=""/>
+<valueDef value="MENTAL" description=""/>
+<valueDef value="MULTIPLA" description=""/>
+<valueDef value="VISUAL" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="des_usuario_situacao" id="F1E9D8B9-8807-706E-5493-D35EF8D37D25">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>89BA40DA-A3D1-729E-57D4-BF68A0A43780</importedID>
+<constraintName>ck_usuario_situacao</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<listOfValues>
+<valueDef value="ATIVO" description=""/>
+<valueDef value="BLOQUEADO" description=""/>
+<valueDef value="INATIVO" description=""/>
+</listOfValues>
+<defaultValue>&apos;ATIVO&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_des_situacao</notNullConstraintName>
+</Column>
+<Column name="dat_usuario_cadastro" id="2F6D0AB0-E659-0C74-7987-32A13F244A4E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DB5844DB-C09A-3057-B9D7-C22B2A311901</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_usu_dat_cadastro</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E3D24AB9-095F-6EB4-3FE2-52E4F4A570F1" name="pk_usuario">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C323113B-1B6A-54A7-712D-306255407850</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9A2E5E1E-11D3-9DBB-4CBC-7958909A44D4" name="uk_usuario_email">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D63091F2-AC89-E1CE-E86E-7488350DC7F2</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8A2BB2CD-E2DD-83BE-7173-D0850FCF5FD3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="82948F68-1E93-446A-3B47-84E43592EE89" name="uk_usuario_login">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DC1C4FB2-7073-F95A-7D04-78B2A625669A</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="09305DDC-66AB-7B17-F453-38D1304E09E2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3FD9CFCD-34D6-56AA-718C-A85F807E5020" name="uk_usuario_cpf">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>67D8E983-3C54-4551-87BC-2D9B1E369C6B</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2DCD45F0-FDCC-D943-9828-B91F1D43FE88"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C0D4C92C-8D55-2A8D-D7F9-C9E7ACBAB9EE" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_usuario_perfil">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>99291BA6-5AA5-555D-8FE5-762CF4E606DD</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B6E6D9EF-E0F7-63F9-955C-FE427D965A4F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B5BCAB2F-D207-66A6-64B3-4633A129807A" name="fk_usuario_perfil">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B6E6D9EF-E0F7-63F9-955C-FE427D965A4F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_usuario_email_lw" directorySegmentName="seg_0" id="97A68D4B-CEB1-3C20-DEDA-42DB4B3B6FD7">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D02C0E0C-25D7-7E76-5F86-367663F33699</importedID>
+<rule><![CDATA[des_usuario_email = LOWER(des_usuario_email)]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_usuario_login" directorySegmentName="seg_0" id="C1EC0EED-1533-8263-D183-CE20BB1D877A">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>BCA751A7-F80E-2E91-3E8C-F8C65408D5EC</importedID>
+<rule><![CDATA[REGEXP_LIKE(nom_usuario_login, '^[A-Z][A-Z0-9_]{0,29}$')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_usuario_pcd_tipo" directorySegmentName="seg_0" id="8F9FC954-F2C3-E6A4-9F08-2209B696316B">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D2466ACF-F639-E489-6A62-40A5BEDA0990</importedID>
+<rule><![CDATA[(ind_usuario_pcd = 'S' AND des_usuario_tipo_deficiencia IS NOT NULL) OR (ind_usuario_pcd = 'N' AND des_usuario_tipo_deficiencia IS NULL)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -1,0 +1,42 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_ocorrencia_bi" directorySegmentName="seg_0" id="A73B0285-40AB-3395-1E0A-6FDE0607639C">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT</actions>
+<body><![CDATA[DECLARE
+    v_usuario    SCH_PDOF_001.tb_usuario.cod_usuario%TYPE;
+    v_status     SCH_PDOF_001.tb_status_ocorrencia.cod_status%TYPE;
+    v_sequencial NUMBER(12);
+BEGIN
+    BEGIN
+        SELECT cod_usuario INTO v_usuario
+          FROM SCH_PDOF_001.tb_usuario
+         WHERE nom_usuario_login = USER;
+        :NEW.cod_usuario := v_usuario;
+    EXCEPTION
+        WHEN NO_DATA_FOUND THEN
+            NULL;  -- conta administrativa: mantem o autor informado no INSERT
+    END;
+    SELECT cod_status INTO v_status
+      FROM SCH_PDOF_001.tb_status_ocorrencia
+     WHERE sig_status = 'REGISTRADA';
+    :NEW.cod_status_atual := v_status;
+    IF :NEW.cod_ocorrencia IS NULL THEN
+        :NEW.cod_ocorrencia := SCH_PDOF_001.seq_ocorrencia.NEXTVAL;
+    END IF;
+    IF :NEW.dat_ocorrencia_registro IS NULL THEN
+        :NEW.dat_ocorrencia_registro := SYSTIMESTAMP;
+    END IF;
+    IF :NEW.num_ocorrencia_protocolo IS NULL THEN
+        v_sequencial := SCH_PDOF_001.seq_protocolo.NEXTVAL;
+        :NEW.num_ocorrencia_protocolo := 'PDOF-'
+            || TO_CHAR(:NEW.dat_ocorrencia_registro, 'YYYY')
+            || '-' || TO_CHAR(v_sequencial, 'FM000000000000');
+    END IF;
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+</TriggerOraclev10g>

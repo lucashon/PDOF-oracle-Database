@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_evidencia_biu" directorySegmentName="seg_0" id="17608E3E-9BDE-B12C-ACCA-5ABD083F8B7B">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+    v_usuario    SCH_PDOF_001.tb_usuario.cod_usuario%TYPE;
+    v_perfil     SCH_PDOF_001.tb_perfil.sig_perfil%TYPE;
+    v_ocorrencia SCH_PDOF_001.tb_ocorrencia.cod_ocorrencia%TYPE;
+    v_qtd        NUMBER;
+BEGIN
+    IF INSERTING THEN
+        BEGIN
+            SELECT u.cod_usuario, p.sig_perfil INTO v_usuario, v_perfil
+              FROM SCH_PDOF_001.tb_usuario u
+              JOIN SCH_PDOF_001.tb_perfil  p ON p.cod_perfil = u.cod_perfil
+             WHERE u.nom_usuario_login = USER;
+            :NEW.cod_usuario := v_usuario;
+        EXCEPTION
+            WHEN NO_DATA_FOUND THEN
+                v_perfil := NULL;  -- conta administrativa: mantem o autor informado
+        END;
+        IF v_perfil = 'CIDADAO' THEN
+            IF :NEW.cod_providencia IS NOT NULL THEN
+                RAISE_APPLICATION_ERROR(-20037,
+                    'O cidadao envia apenas evidencias do problema, sem providencia.');
+            END IF;
+            SELECT COUNT(*) INTO v_qtd
+              FROM SCH_PDOF_001.tb_ocorrencia
+             WHERE cod_ocorrencia = :NEW.cod_ocorrencia
+               AND cod_usuario = v_usuario;
+            IF v_qtd = 0 THEN
+                RAISE_APPLICATION_ERROR(-20036,
+                    'O cidadao so pode enviar evidencias das proprias ocorrencias.');
+            END IF;
+        END IF;
+    END IF;
+    IF :NEW.cod_providencia IS NOT NULL THEN
+        BEGIN
+            SELECT e.cod_ocorrencia INTO v_ocorrencia
+              FROM SCH_PDOF_001.tb_providencia    p
+              JOIN SCH_PDOF_001.tb_encaminhamento e ON e.cod_encaminhamento = p.cod_encaminhamento
+             WHERE p.cod_providencia = :NEW.cod_providencia;
+        EXCEPTION
+            WHEN NO_DATA_FOUND THEN
+                RAISE_APPLICATION_ERROR(-20035, 'Providencia da evidencia nao cadastrada.');
+        END;
+        IF v_ocorrencia <> :NEW.cod_ocorrencia THEN
+            RAISE_APPLICATION_ERROR(-20026,
+                'A providencia da evidencia deve pertencer a mesma ocorrencia.');
+        END IF;
+    END IF;
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>C5A10D9E-9A43-5E3A-6B29-81D42AC96E6E, 45E0239E-E283-898E-F428-2DFECCD81D83</columns>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>88AB4242-513B-8808-0C8E-5958E7BDE12C</table>
+</TriggerOraclev10g>

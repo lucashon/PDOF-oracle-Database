@@ -1,0 +1,30 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_providencia_biu" directorySegmentName="seg_0" id="61568454-EB15-531D-7C7F-4BCAFC8882DC">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+    v_usuario SCH_PDOF_001.tb_usuario.cod_usuario%TYPE;
+BEGIN
+    IF INSERTING THEN
+        BEGIN
+            SELECT cod_usuario INTO v_usuario
+              FROM SCH_PDOF_001.tb_usuario
+             WHERE nom_usuario_login = USER;
+            :NEW.cod_usuario := v_usuario;
+        EXCEPTION
+            WHEN NO_DATA_FOUND THEN
+                NULL;  -- conta administrativa: mantem o responsavel informado
+        END;
+    ELSIF :OLD.cod_encaminhamento <> :NEW.cod_encaminhamento THEN
+        RAISE_APPLICATION_ERROR(-20027,
+            'Nao e permitido transferir uma providencia para outro encaminhamento.');
+    END IF;
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>BD3B9D40-3A23-1370-556F-5DF47461FF40</columns>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>CED7D15C-6201-5FF3-E2D3-13368BEE61E0</table>
+</TriggerOraclev10g>

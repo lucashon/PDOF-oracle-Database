@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="9AF6D2F0-BD31-0DA1-3843-C77CCB089A02" mainViewID="5101160A-7107-1FF3-AA21-F22B204EDF41">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:31:18 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

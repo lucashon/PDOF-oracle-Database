@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="34C9841A-D8F9-A743-125F-A5E324715E89" containerWithKeyObject="14A750E7-0C8B-3F22-D363-C2D59E3F6322" localFKIndex="3BFBC086-C75D-CD04-D882-CAD319DFBE70" name="fk_gestor_orgao_orgao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>9BCD9DE7-C894-D849-DCB2-531585CD4BD4</importedID>
+<referredTableLongName>SCH_PDOF_001.tb_orgao</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>89F5237F-C24D-E81A-03BF-D8A54BFD685A</referredTableID>
+<keyObject>B275F27A-8865-1035-2C66-48AD315D3226</keyObject>
+<referredKeyID>B275F27A-8865-1035-2C66-48AD315D3226</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_orgao</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

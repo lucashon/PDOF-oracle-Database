@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableViewProxyOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TableViewProxyOraclev10g" name="vw_historico_ocorrencia" directorySegmentName="seg_0" id="23EAEC6A-1A52-53A3-9432-ACF557E5EE37">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>A8E6A71F-6BCC-212D-932C-ABB7D12F376E</schemaObject>
+<checkOptionName>ck_vw_hist_leitura</checkOptionName>
+<readOnly>YES</readOnly>
+</TableViewProxyOraclev10g>

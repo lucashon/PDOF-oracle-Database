@@ -1,0 +1,298 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="88AB4242-513B-8808-0C8E-5958E7BDE12C" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_evidencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Metadados do arquivo enviado. O binario reside em armazenamento de objetos externo - o banco guarda apenas o caminho, o tipo, o tamanho e o hash.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DBB71644-198C-D96B-3775-791468A84E49</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_evidencia" id="CB6EF9E5-9D5F-FDB2-42D6-58FC7EAEF652">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C8C0D999-9DCB-72E9-A645-8CEBBB77F32F</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_cod</notNullConstraintName>
+</Column>
+<Column name="cod_ocorrencia" id="C5A10D9E-9A43-5E3A-6B29-81D42AC96E6E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3E60C232-EED7-DDE2-7676-F3BC66904B57</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_cod_ocorrencia</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="41A26AF6-1420-1EBC-A211-3914BE3364D7" referredColumn="91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5"/>
+</associations>
+</Column>
+<Column name="cod_providencia" id="45E0239E-E283-898E-F428-2DFECCD81D83">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo = evidencia do problema (foto do antes). Preenchido = evidencia da execucao (foto do depois). tg_evidencia_biu valida que a providencia pertence a mesma ocorrencia.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D203C61B-A149-0EC8-3603-F041D2829621</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B7589F4A-A48D-BEEF-24E3-760F80E3C01D" referredColumn="9F100311-FA30-482F-094B-D0B33501857E"/>
+</associations>
+</Column>
+<Column name="cod_usuario" id="E67A9C09-DC4A-0148-C999-276D089E92BB">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>FC37BDBA-1010-ADDE-F02E-F89C886107A2</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="4B30710B-67AB-E4C9-F1F3-E263796A8428" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="des_evidencia_caminho" id="154FD086-A5ED-9B04-FC8B-09CC5B7D88D5">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C8161FA2-4D70-4451-FCBC-B55810862011</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C0AD51D4-6FCD-EEEF-0EA0-4842B173818D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_des_caminho</notNullConstraintName>
+</Column>
+<Column name="nom_evidencia_arquivo" id="7AE065AB-0395-B0EC-8D57-E6EE551F22BE">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>28D17690-C50F-55DD-0FFA-06707197BB8E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F483B0FA-F5AB-6735-5F7B-4551AEDF1131</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_nom_arquivo</notNullConstraintName>
+</Column>
+<Column name="des_evidencia_tipo" id="63144D84-D194-1B95-4C96-559764BA0C1E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3D628E07-3C29-193B-A110-BA3777FEA356</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_des_tipo</notNullConstraintName>
+</Column>
+<Column name="des_evidencia_mime" id="F3C8C417-98D4-0505-839B-7F1CE6A15163">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>E4151D97-862D-575E-117A-64021C98F08D</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>DCE9006A-0050-B98F-2F8A-F658062102E4</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_des_mime</notNullConstraintName>
+</Column>
+<Column name="num_evidencia_tamanho" id="02F9EAC1-3AEE-9E01-9CA4-531B4B10A6F2">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>335FC3D7-C4F3-89C9-267C-0367670DE435</importedID>
+<constraintName>ck_evidencia_tamanho</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6DE513E0-5461-1186-3137-0444D59DAC38</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="num_evidencia_tamanho &gt; 0 AND num_evidencia_tamanho &lt;= 26214400"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_num_tamanho</notNullConstraintName>
+</Column>
+<Column name="des_evidencia_hash" id="4CE8C6EA-97F1-2C1D-01C8-189E60245F96">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Impede o envio duplicado da mesma foto na mesma ocorrencia e garante a integridade do arquivo externo.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D546C75F-83FB-8583-FC19-CA4524B8C905</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>7EB81988-2EA0-A791-5117-6FD6FA7BAECD</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_des_hash</notNullConstraintName>
+</Column>
+<Column name="des_evidencia" id="DD6BA0AF-0877-3CAD-8412-8807241A6683">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: descricao complementar ou texto alternativo.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>0E5EFB48-E82D-00FB-D7F8-56EE0717636B</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>6ADD5616-A40F-8B8A-00E0-BE82AAE37716</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dat_evidencia_envio" id="3D9E8305-5433-D111-B8A8-4BE9EABD6660">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>EE7C90C0-8D0E-1B58-38AE-5105C749F685</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_evid_dat_envio</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FFB4289F-C99E-00AA-836F-D196DF8F62B6" name="pk_evidencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6E25E8C2-06BE-C480-3A6E-D6015FAD295B</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CB6EF9E5-9D5F-FDB2-42D6-58FC7EAEF652"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F7201B12-489A-CBD4-8536-5E34F49D5CA6" name="uk_evidencia_caminho">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>A4A5D88B-DB52-6D8A-C1FE-21A87B3B0BB5</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="154FD086-A5ED-9B04-FC8B-09CC5B7D88D5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="89CF4E0D-8EEE-77B2-CD17-D87FA5451BD2" name="uk_evidencia_hash">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>AE23486C-3BE1-7925-2A80-EAC49C70A4C9</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5A10D9E-9A43-5E3A-6B29-81D42AC96E6E"/>
+<colUsage columnID="4CE8C6EA-97F1-2C1D-01C8-189E60245F96"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6254D77F-0FB3-1F99-7BFD-6A2EF8C6F212" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_evidencia_provid">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3758FA15-71AF-8955-0276-2D3CAB707FD5</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45E0239E-E283-898E-F428-2DFECCD81D83"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D87FBEBE-DA30-0791-D784-CBD47C97593B" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_evidencia_usuario">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DF0CF5C6-357F-7505-04C2-940080331EE0</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E67A9C09-DC4A-0148-C999-276D089E92BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7ECFC463-BE7B-69F4-7312-80982EACE474" name="fk_evidencia_ocorr">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5A10D9E-9A43-5E3A-6B29-81D42AC96E6E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C4A3CDDA-1357-DD99-5CC5-A20759860A2D" name="fk_evidencia_provid">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45E0239E-E283-898E-F428-2DFECCD81D83"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9D9F4474-6DE8-8A04-60DE-0C3A7CE92C5E" name="fk_evidencia_usuario">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E67A9C09-DC4A-0148-C999-276D089E92BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_evidencia_tipo" directorySegmentName="seg_0" id="E98171B9-C8C9-384E-A5A0-B7A1E3DAAFC0">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>44648A94-EA42-AEF7-9EF4-14F4C94E8BD2</importedID>
+<rule><![CDATA[des_evidencia_tipo IN ('IMAGEM','VIDEO','AUDIO','DOCUMENTO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_evidencia_hash" directorySegmentName="seg_0" id="831B4A6A-28AB-8B1B-D945-40A3801F2BB0">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>72AC277F-97BF-AA1C-641C-9101E745543C</importedID>
+<rule><![CDATA[REGEXP_LIKE(des_evidencia_hash, '^[a-f0-9]{64}$')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

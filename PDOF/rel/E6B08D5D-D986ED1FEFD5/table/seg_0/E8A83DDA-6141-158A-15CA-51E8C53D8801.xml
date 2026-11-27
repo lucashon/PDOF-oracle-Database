@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E8A83DDA-6141-158A-15CA-51E8C53D8801" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_categoria_barreira">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Categorias legais de barreira - Lei 13.146/2015 (LBI), art. 3, IV, alineas a a f.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>20284023-2AF0-59D5-6FA8-87AA688E6154</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_categoria" id="1DBC13CD-3A0B-490C-B8CB-AEA6143DFA5B">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>0DB8E10B-EFC3-E208-9B40-EF99F84356DF</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_cat_cod</notNullConstraintName>
+</Column>
+<Column name="sig_categoria" id="4D8440F0-3D2F-7FDB-DDC9-7C2E723BFD8D">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>BE27462F-2073-3A3B-6794-2857CB644F97</importedID>
+<constraintName>ck_categoria_barr_sigla</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9A03C782-C499-D3E9-0239-9E1218AA2E15</domain>
+<listOfValues>
+<valueDef value="ARQUITETONICA" description=""/>
+<valueDef value="ATITUDINAL" description=""/>
+<valueDef value="COMUNICACAO" description=""/>
+<valueDef value="TECNOLOGICA" description=""/>
+<valueDef value="TRANSPORTES" description=""/>
+<valueDef value="URBANISTICA" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_cat_sig</notNullConstraintName>
+</Column>
+<Column name="nom_categoria" id="6C0D18BC-8D96-240D-C014-C67963E1479D">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>9D37D27E-D12D-847B-8029-2F16AF6639CC</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>A5A919C5-6B12-EDCE-FD45-73FAAC1BA98C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_cat_nom</notNullConstraintName>
+</Column>
+<Column name="des_categoria" id="D36EBE72-2B49-DBD5-31C3-21D5CDDAAB8B">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C69E22FE-1C95-71B3-5BC5-682628BF95DB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>93E6267D-9E05-9228-4AD2-238B7087B9ED</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_cat_des</notNullConstraintName>
+</Column>
+<Column name="des_categoria_base_legal" id="64F08213-8324-3B6F-4F2C-FAA56ACCEAA1">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>392FEEA4-6E5B-2A4D-AAF2-DD0BF8C2BC89</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>88106256-8C8F-1786-26C2-A4760618486B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_cat_des_base_legal</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="568FC2B3-4C4E-3A4E-0155-0FC8E5D49501" name="pk_categoria_barreira">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>7EC17FA5-4D65-F428-D9B2-FF77C53AD145</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1DBC13CD-3A0B-490C-B8CB-AEA6143DFA5B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C710409B-3F3F-0AAE-977D-B55B46DD339C" name="uk_categoria_barr_sigla">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>52D22113-F73C-9DF6-431E-987C75F4A310</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4D8440F0-3D2F-7FDB-DDC9-7C2E723BFD8D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="15712304-F92E-23F2-DCAA-5BA5F663ED14" name="uk_categoria_barr_nome">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B0D7F4B4-2DE4-BDF5-EABF-EF7491FD53E1</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6C0D18BC-8D96-240D-C014-C67963E1479D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

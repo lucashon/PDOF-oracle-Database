@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<RoleOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.RoleOraclev10g" name="RL_PDOF_ADMIN" directorySegmentName="seg_0" id="35D2C52B-E1CF-0EF2-3F81-BC990F68C4DC">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:32 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<roles>RL_PDOF_GESTOR</roles>
+<permissions>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions36" id="DD5D9D46-90DB-CC9A-68CC-D54798F32364">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT, INSERT</privileges>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions37" id="18EFE46A-D299-4B1F-8E6B-18423EA9A0DA">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<columnList>cod_perfil, UPDATE</columnList>
+<columnsTable>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</columnsTable>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions38" id="7591C862-A753-92D6-E7F4-453D7702E0C7">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<columnList>nom_usuario, UPDATE</columnList>
+<columnsTable>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</columnsTable>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions39" id="9A4C8622-7518-1885-8B48-B9704B6A3023">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<columnList>des_usuario_email, UPDATE</columnList>
+<columnsTable>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</columnsTable>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions40" id="51A494E8-7AFB-A230-32D2-FB2857EF80DC">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<columnList>num_usuario_cpf, UPDATE</columnList>
+<columnsTable>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</columnsTable>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions41" id="EADE3D2A-0FB6-F460-5F30-B52C96808586">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<columnList>num_usuario_telefone, UPDATE</columnList>
+<columnsTable>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</columnsTable>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions42" id="FED932BA-98BA-80EE-B555-7B1D33ED223E">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<columnList>des_usuario_situacao, UPDATE</columnList>
+<columnsTable>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</columnsTable>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions43" id="E3ECCD2D-8210-BB42-18D8-EDCA54B64F1A">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT, INSERT, UPDATE</privileges>
+<table>14A750E7-0C8B-3F22-D363-C2D59E3F6322</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions44" id="7ADE8B59-859C-9C02-A86A-74C90C754567">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT, INSERT, UPDATE</privileges>
+<table>89F5237F-C24D-E81A-03BF-D8A54BFD685A</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions45" id="1A868111-1CA0-1A84-2A91-855AEAF896C2">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT, INSERT, UPDATE</privileges>
+<table>48832D17-2B4F-1D22-AF6E-C1971DC0A501</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions46" id="7152EA58-315D-FA97-D603-6DB0211854AE">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>INSERT, UPDATE</privileges>
+<table>E8A83DDA-6141-158A-15CA-51E8C53D8801</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions47" id="FBDEDDFD-9DEA-CCE1-B726-2A5A9EBC3351">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>INSERT, UPDATE</privileges>
+<table>C012C081-101A-161A-D6E6-8B7CD38E5A1A</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions48" id="18DB4AB1-D7E8-5311-6050-6EC709E74587">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<sequence>4F0D9F40-8A16-326D-6665-D63F7547A53E</sequence>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions49" id="0828A5F2-CEE6-1C2C-A3AC-7108AE11DEAF">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<sequence>552ECBB9-6873-58E9-03B1-847CB9B674C6</sequence>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions50" id="4A80366B-CAC5-43F2-78F4-9459831E1811">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<sequence>BFC8C64C-32F6-21E5-4836-22555E044D9A</sequence>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions51" id="746201BF-3B4A-4CB8-D94B-4E7426B72F37">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<sequence>FC91DF95-A9F9-BF46-3706-CAA8CA92DAFD</sequence>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions52" id="D55F8757-045B-B251-87F1-F978A0C62043">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<sequence>63E983A3-A18B-40CD-0E9C-788085895EF8</sequence>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions53" id="D367B957-DB0E-155F-F7F0-908A75D63D28">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<sequence>060402E3-98F1-B90C-57B0-7F9D31A12F1B</sequence>
+</Permission>
+</permissions>
+</RoleOraclev10g>

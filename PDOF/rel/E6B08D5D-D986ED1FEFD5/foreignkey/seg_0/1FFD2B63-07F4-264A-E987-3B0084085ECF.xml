@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1FFD2B63-07F4-264A-E987-3B0084085ECF" containerWithKeyObject="3AAA83A4-487D-D7A4-5469-338C5F92AE5A" localFKIndex="829AFBE3-4D0D-8F90-5A2F-41D682A7D6A0" name="fk_apoio_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>80D5ECCD-B8E1-8716-B407-0B78AC465719</importedID>
+<referredTableLongName>SCH_PDOF_001.tb_ocorrencia</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A3371819-48C5-A049-98C4-6FA0ED9672F7</referredTableID>
+<keyObject>8CA98141-68B2-82D5-0772-148DA17C2704</keyObject>
+<referredKeyID>8CA98141-68B2-82D5-0772-148DA17C2704</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_ocorrencia</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

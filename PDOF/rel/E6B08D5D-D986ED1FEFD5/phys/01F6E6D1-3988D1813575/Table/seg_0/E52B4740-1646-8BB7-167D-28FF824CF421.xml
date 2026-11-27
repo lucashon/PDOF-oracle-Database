@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="tb_localizacao" directorySegmentName="seg_0" id="E52B4740-1646-8BB7-167D-28FF824CF421">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>A8E6A71F-6BCC-212D-932C-ABB7D12F376E</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<tableSpace>4A6ABDDC-0C5C-FC4B-4583-8AF691AB5E44</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="nom_localizacao_cidade" id="3297ACA8-2985-6B75-D884-E05497958FA2">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nom_localizacao_bairro" id="6012A235-DE0C-994C-F012-9C2B23732A7E">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="des_localizacao_referencia" id="6586039B-DCA1-4B6B-1BA0-FEEE7B70AE24">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="num_localizacao_numero" id="6650941A-4E98-7F47-95E1-F453B67057FD">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="num_localizacao_cep" id="8FCB90F4-00B7-A948-9EF5-9DE82E8C1AA0">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="des_localizacao_logradouro" id="9234D271-E0FC-81B9-8DF3-2837585E5CEB">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="cod_localizacao" id="C4192B11-856C-7A8B-262D-5DAB1D86A7A2">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="sig_localizacao_uf" id="EEA981A2-085A-AA96-884D-350CE3157E91">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="num_localizacao_latitude" id="F7E122E4-C866-96F3-748B-F66FCBB09EA2">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="num_localizacao_longitude" id="F8069AEB-92BD-ADB7-A1D5-F2560E9AF256">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="idx_localizacao_coord" id="0C123C24-6709-5BB8-B179-B2C7E3D201F3">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>A8E6A71F-6BCC-212D-932C-ABB7D12F376E</schemaObject>
+<logging></logging>
+<tableSpace>1C9EDE83-9C0D-4C65-6624-4C7C4E3BEC17</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="idx_localizacao_bairro" id="3FAC5045-0B99-9BDB-9A88-75D749855ACA">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>A8E6A71F-6BCC-212D-932C-ABB7D12F376E</schemaObject>
+<logging></logging>
+<tableSpace>1C9EDE83-9C0D-4C65-6624-4C7C4E3BEC17</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="pk_localizacao" id="4F5FA2DC-FAC5-DF37-2651-DDC97C8F652F">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<logging></logging>
+<tableSpace>1C9EDE83-9C0D-4C65-6624-4C7C4E3BEC17</tableSpace>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

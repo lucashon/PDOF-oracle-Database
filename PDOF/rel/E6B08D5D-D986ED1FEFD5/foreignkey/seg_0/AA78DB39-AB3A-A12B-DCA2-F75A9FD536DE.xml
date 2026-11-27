@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AA78DB39-AB3A-A12B-DCA2-F75A9FD536DE" containerWithKeyObject="A3371819-48C5-A049-98C4-6FA0ED9672F7" localFKIndex="9E43C5EB-A08C-A2F3-C4C9-E5CB310AF1C0" name="fk_ocorrencia_categoria">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>40D96558-885F-5983-69D3-04EAA8AA4BC6</importedID>
+<referredTableLongName>SCH_PDOF_001.tb_categoria_barreira</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E8A83DDA-6141-158A-15CA-51E8C53D8801</referredTableID>
+<keyObject>568FC2B3-4C4E-3A4E-0155-0FC8E5D49501</keyObject>
+<referredKeyID>568FC2B3-4C4E-3A4E-0155-0FC8E5D49501</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_categoria</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

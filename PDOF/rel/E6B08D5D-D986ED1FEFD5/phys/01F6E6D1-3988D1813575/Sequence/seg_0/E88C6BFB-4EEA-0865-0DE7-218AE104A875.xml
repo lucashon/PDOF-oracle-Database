@@ -1,0 +1,12 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SequenceOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.SequenceOraclev10g" name="seq_protocolo" directorySegmentName="seg_0" id="E88C6BFB-4EEA-0865-0DE7-218AE104A875">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:32 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<incrementBy>1</incrementBy>
+<maxValue>999999999999</maxValue>
+<noCache>YES</noCache>
+<startWith>1</startWith>
+<user>53416C93-1EB8-DC94-78F7-192FE1B38742</user>
+</SequenceOraclev10g>

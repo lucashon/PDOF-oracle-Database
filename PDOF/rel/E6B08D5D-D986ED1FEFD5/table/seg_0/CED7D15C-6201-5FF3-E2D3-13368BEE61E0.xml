@@ -1,0 +1,244 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CED7D15C-6201-5FF3-E2D3-13368BEE61E0" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_providencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Acao concreta executada pelo poder publico. Vinculada ao ENCAMINHAMENTO, e nao a OCORRENCIA, porque o orgao executor ja e determinado pelo encaminhamento.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>9E12D846-A971-64E6-6A6B-25D1666DA133</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_providencia" id="9F100311-FA30-482F-094B-D0B33501857E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C5022837-4E70-33F5-2547-2EAF91DD7455</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_prov_cod</notNullConstraintName>
+</Column>
+<Column name="cod_encaminhamento" id="BD3B9D40-3A23-1370-556F-5DF47461FF40">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DCEF1A32-4F10-6002-8D05-2BBDF300DC3B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_prov_cod_encaminhamento</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="E0776373-9BE2-7578-5D1E-A7B73E98CE33" referredColumn="C8AB9B55-DEF5-ACC0-20B2-80B17BEB52D4"/>
+</associations>
+</Column>
+<Column name="cod_usuario" id="2764CC4A-BCFF-EB25-1EA5-E139EA2B0637">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>E30703D6-5E9B-F421-25EF-38A24251DC96</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_prov_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="B55CD51E-E250-9F3F-D153-350065618A2A" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="des_providencia" id="C08A55CA-5064-365A-7F2C-815370A1F4A7">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>87DBF8BD-FDB4-7AD6-4C08-700097C159D1</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>7DC01FC6-6C5F-878E-FC48-4DD31D7C79B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_prov_des</notNullConstraintName>
+</Column>
+<Column name="des_providencia_situacao" id="0C2E4444-31BC-20E9-1F80-13E95217E0D5">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F17A0219-098C-1681-8BBD-D1278986FE74</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<defaultValue>&apos;PLANEJADA&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_prov_des_situacao</notNullConstraintName>
+</Column>
+<Column name="dat_providencia_inicio" id="0707F4F8-9E25-310E-360A-82275ED55F30">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>9658243E-C2B8-DDB8-D05D-0A212478A6EF</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B7EE6B33-D9CD-DB81-4983-7CBF0D8EF0E0</domain>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_prov_dat_inicio</notNullConstraintName>
+</Column>
+<Column name="dat_providencia_conclusao" id="937CC2C8-A57F-D4CB-B714-F37FBE5DC9CA">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo antes da conclusao; obrigatorio na situacao CONCLUIDA (ck_providencia_result).]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>8EB0C9D6-F550-D404-98EB-73D8DA7AA272</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B7EE6B33-D9CD-DB81-4983-7CBF0D8EF0E0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="des_providencia_resultado" id="E876D794-3FBB-CC6F-8AF1-A12DEF0B0735">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo antes da conclusao; obrigatorio na situacao CONCLUIDA (ck_providencia_result).]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>AFA2D6B0-400A-85B6-18B0-E18CB041E3DC</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>7DC01FC6-6C5F-878E-FC48-4DD31D7C79B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="val_providencia_custo" id="8D542436-D4FA-0F81-3518-71A0527B368A">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: reparos podem nao ter custo individualizado; quando informado, nao pode ser negativo.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>27ACAA7B-AA1F-7523-F13E-870D3EEA398E</importedID>
+<constraintName>ck_providencia_custo</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E76D48B3-47DC-5037-57BF-65DBD933E50F</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="val_providencia_custo IS NULL OR val_providencia_custo &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="des_providencia_observacao" id="50A5181C-370A-500F-9034-014A70B2E4DC">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: anotacao complementar de gestao.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>AF3EA3CE-1128-C2B4-3BD7-2C14E75065D5</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C0AD51D4-6FCD-EEEF-0EA0-4842B173818D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7FE3A16E-3B51-DC15-BD5E-5881AE01687A" name="pk_providencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>AFE768D2-C192-384D-3D34-B85786C3867D</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9F100311-FA30-482F-094B-D0B33501857E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8297FDAB-DA09-D4BD-D969-C7A36D48FB92" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_providencia_encam">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5FB9E9CE-46D0-D115-2959-5B7D55705F6D</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD3B9D40-3A23-1370-556F-5DF47461FF40"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7D17A38C-BB5D-CD35-42CF-8C3E18E8D9DB" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_providencia_usu">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C6062911-53F1-986B-975C-9CE661902FD8</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2764CC4A-BCFF-EB25-1EA5-E139EA2B0637"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6EDB047F-BDFB-B775-7673-3A389D835CF7" name="fk_providencia_encam">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD3B9D40-3A23-1370-556F-5DF47461FF40"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="72E8974C-6D9D-4187-E18D-DA20B2AA5BD1" name="fk_providencia_usu">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2764CC4A-BCFF-EB25-1EA5-E139EA2B0637"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_providencia_situ" directorySegmentName="seg_0" id="5B7F14E2-756F-12E7-9661-27F60505836D">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6B82E4DB-A881-BAF0-2514-F6EB74B9E530</importedID>
+<rule><![CDATA[des_providencia_situacao IN ('PLANEJADA','EM_EXECUCAO','CONCLUIDA','CANCELADA')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_providencia_period" directorySegmentName="seg_0" id="B1FE481E-1263-B9DA-A0B8-32DFD3378550">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3EB45AB8-75EB-D25C-0E8A-9E14DAAB0E74</importedID>
+<rule><![CDATA[dat_providencia_conclusao IS NULL OR dat_providencia_conclusao >= dat_providencia_inicio]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_providencia_result" directorySegmentName="seg_0" id="BED5A267-E878-E473-0840-A14B6A8D8641">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>CFFDFCDF-6003-8A4D-05A8-265549742611</importedID>
+<rule><![CDATA[des_providencia_situacao <> 'CONCLUIDA' OR (dat_providencia_conclusao IS NOT NULL AND des_providencia_resultado IS NOT NULL)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

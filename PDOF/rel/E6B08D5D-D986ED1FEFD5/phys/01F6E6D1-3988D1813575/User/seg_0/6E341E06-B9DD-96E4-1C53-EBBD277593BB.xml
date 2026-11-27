@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="USR_PDOF_GES_CARLOS" directorySegmentName="seg_0" id="6E341E06-B9DD-96E4-1C53-EBBD277593BB">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:32 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>5791A92B-63AF-AE62-A605-5C5B25E101AB</schemaObject>
+<defTableSpace>4A6ABDDC-0C5C-FC4B-4583-8AF691AB5E44</defTableSpace>
+<identifier>15BEFBC31FA9FE0E87411D4605AD101052D17368C90E9313130DFAB31856432F0F6531FF6D2BC12FB193BBC86090CBBC4F</identifier>
+<profile>PRF_PDOF_GESTOR</profile>
+<roles>RL_PDOF_GESTOR</roles>
+<temptSGroupName>TEMP</temptSGroupName>
+</UserOraclev10g>

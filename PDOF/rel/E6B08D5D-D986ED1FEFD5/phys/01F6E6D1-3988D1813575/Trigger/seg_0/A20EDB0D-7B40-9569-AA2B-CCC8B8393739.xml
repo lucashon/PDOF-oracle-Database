@@ -1,0 +1,27 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_gestor_orgao_biu" directorySegmentName="seg_0" id="A20EDB0D-7B40-9569-AA2B-CCC8B8393739">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+    v_perfil SCH_PDOF_001.tb_perfil.sig_perfil%TYPE;
+BEGIN
+    SELECT p.sig_perfil INTO v_perfil
+      FROM SCH_PDOF_001.tb_usuario u
+      JOIN SCH_PDOF_001.tb_perfil  p ON p.cod_perfil = u.cod_perfil
+     WHERE u.cod_usuario = :NEW.cod_usuario;
+    IF v_perfil <> 'GESTOR' THEN
+        RAISE_APPLICATION_ERROR(-20032,
+            'Somente usuarios de perfil GESTOR podem ser vinculados a um orgao.');
+    END IF;
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        RAISE_APPLICATION_ERROR(-20033, 'Usuario do vinculo nao cadastrado.');
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>1E49D21A-76BC-5287-5532-E06C57116AED</columns>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>14A750E7-0C8B-3F22-D363-C2D59E3F6322</table>
+</TriggerOraclev10g>

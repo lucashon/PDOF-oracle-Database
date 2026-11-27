@@ -1,0 +1,230 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_historico_status">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Trilha de auditoria que permite apenas insercao. tg_historico_bud bloqueia UPDATE e DELETE. A FK sem cascata impede excluir uma ocorrencia que possua historico; as duas regras sao coerentes.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>7D05DEB6-E535-8B19-1A54-1FB02A8E8CD4</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_historico" id="0A2135BF-1C9B-6771-C95A-DFB43FB514B0">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B1ED913F-6344-0B50-DAC8-A0D98B6F2AB6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_hist_cod</notNullConstraintName>
+</Column>
+<Column name="cod_ocorrencia" id="F46F46BF-963F-46F7-1613-75BB50B34FE3">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>179B5EF0-6044-6220-4A9D-0E52EEC6B30F</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_hist_cod_ocorrencia</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="412FE812-B3FE-4FBA-56F0-FF461F22A5D4" referredColumn="91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5"/>
+</associations>
+</Column>
+<Column name="cod_status_anterior" id="3FA0DCDD-65F6-6527-2076-AECDABDB7417">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo apenas na abertura (nao havia status anterior). O gatilho preenche nas alteracoes.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>FF15BBB8-7D64-BCA6-F56D-B01B224CFB8C</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8E1D8BF4-7DAA-6211-6351-DBAC2589C97B" referredColumn="2C8ABE38-5D37-1D1B-1E41-B8DE6BF8B49F"/>
+</associations>
+</Column>
+<Column name="cod_status_novo" id="AC4228D8-BCE0-8941-D5BC-0323CEE386BA">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B771DDA7-0377-3D01-0FCC-857D5AAF4911</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_hist_cod_status_novo</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="071003BD-F1A2-7A57-A340-AC71F425877E" referredColumn="2C8ABE38-5D37-1D1B-1E41-B8DE6BF8B49F"/>
+</associations>
+</Column>
+<Column name="cod_usuario" id="6747483C-2A2B-A603-9977-231E67BE9AFD">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>10C26573-1F9C-E461-ED0E-51EF37299F15</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_hist_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="D6C91B73-279A-B25E-55D9-2BB04A220760" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="dat_historico_alteracao" id="8FED553A-A791-F8F6-35AC-93F0BE703B95">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>7504D79C-54F6-2956-281E-004E153CAF3D</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_hist_dat_alteracao</notNullConstraintName>
+</Column>
+<Column name="des_historico_observacao" id="E808A7B1-93E7-6F5B-B481-705D90526A02">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: justificativa textual complementar da alteracao.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>58AA636A-70A4-40DE-770C-08780682DD46</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C0AD51D4-6FCD-EEEF-0EA0-4842B173818D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3DDFC942-5FDF-BC95-7E4D-7CD66739FDB2" name="pk_historico_status">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F1E9A276-7419-0605-439C-FDA05EDA951C</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0A2135BF-1C9B-6771-C95A-DFB43FB514B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="897E51FB-895E-06B1-1376-ADC186ACA1E6" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_historico_ocorr">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>CCA2535B-3449-ACC6-B5DA-618BE03CA98D</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F46F46BF-963F-46F7-1613-75BB50B34FE3"/>
+<colUsage columnID="8FED553A-A791-F8F6-35AC-93F0BE703B95"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9E856E7C-AA6E-DC83-9732-A02B6570D114" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_historico_usuario">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>15E0CA5D-E3B5-E15D-1B20-90F8E52C5318</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6747483C-2A2B-A603-9977-231E67BE9AFD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B3186210-8872-96F5-5450-DA46A7BEEB6F" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_historico_stat_ant">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>48DF2CD1-4F25-5EAE-CE60-BE14CFC1A200</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3FA0DCDD-65F6-6527-2076-AECDABDB7417"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F4B7E6FB-8AE3-AE89-F770-BC2726E94A19" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="bix_historico_stat_nov">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>296F3C63-5DD5-6682-BFF4-9493710DC6B5</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AC4228D8-BCE0-8941-D5BC-0323CEE386BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7174EFE4-805D-505C-392E-0AB641FB193B" name="fk_historico_ocorrencia">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F46F46BF-963F-46F7-1613-75BB50B34FE3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="34165940-9BCA-7E0D-B23E-208CB6ADB1C1" name="fk_historico_status_ant">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3FA0DCDD-65F6-6527-2076-AECDABDB7417"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B5F6C177-5FF4-C7F1-1F6B-6642B561EAEA" name="fk_historico_status_novo">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AC4228D8-BCE0-8941-D5BC-0323CEE386BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C21B8FF2-9B45-A0FF-ADB0-5C086A62309A" name="fk_historico_usuario">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6747483C-2A2B-A603-9977-231E67BE9AFD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_historico_transicao" directorySegmentName="seg_0" id="0799399C-13C7-AA15-452F-286AA7D6B209">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B8B9F23A-3CDC-61EA-A714-7FE1E19F0D3D</importedID>
+<rule><![CDATA[cod_status_anterior IS NULL OR cod_status_anterior <> cod_status_novo]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

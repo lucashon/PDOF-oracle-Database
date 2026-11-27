@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_apoio_bi" directorySegmentName="seg_0" id="0D7F996E-641B-BEB4-8688-4B05C0C8DD90">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT</actions>
+<body><![CDATA[DECLARE
+    v_usuario SCH_PDOF_001.tb_usuario.cod_usuario%TYPE;
+BEGIN
+    SELECT cod_usuario INTO v_usuario
+      FROM SCH_PDOF_001.tb_usuario
+     WHERE nom_usuario_login = USER;
+    :NEW.cod_usuario := v_usuario;
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        NULL;  -- conta administrativa: mantem o usuario informado
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>3AAA83A4-487D-D7A4-5469-338C5F92AE5A</table>
+</TriggerOraclev10g>

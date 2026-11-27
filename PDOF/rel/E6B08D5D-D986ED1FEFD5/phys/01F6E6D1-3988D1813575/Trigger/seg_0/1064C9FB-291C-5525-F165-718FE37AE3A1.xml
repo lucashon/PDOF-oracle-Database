@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_historico_bud" directorySegmentName="seg_0" id="1064C9FB-291C-5525-F165-718FE37AE3A1">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>DELETE, UPDATE</actions>
+<body><![CDATA[BEGIN
+    RAISE_APPLICATION_ERROR(-20001,
+        'O historico e imutavel: UPDATE e DELETE nao sao permitidos.');
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<scope>FOR EACH STATEMENT</scope>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+</TriggerOraclev10g>

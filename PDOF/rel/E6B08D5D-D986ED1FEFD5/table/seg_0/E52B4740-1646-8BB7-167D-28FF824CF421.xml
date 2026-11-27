@@ -1,0 +1,240 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E52B4740-1646-8BB7-167D-28FF824CF421" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_localizacao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Endereco e ponto geografico da barreira de acessibilidade.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3D59C406-2A99-D3B9-6721-A5EA4915C0C7</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_localizacao" id="C4192B11-856C-7A8B-262D-5DAB1D86A7A2">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>88A8E4D0-CA5C-E2F6-6506-C928C91C174A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_cod</notNullConstraintName>
+</Column>
+<Column name="des_localizacao_logradouro" id="9234D271-E0FC-81B9-8DF3-2837585E5CEB">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>0F131D4A-3E09-F2D0-48C0-27D869483EF8</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F483B0FA-F5AB-6735-5F7B-4551AEDF1131</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_des_logradouro</notNullConstraintName>
+</Column>
+<Column name="num_localizacao_numero" id="6650941A-4E98-7F47-95E1-F453B67057FD">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: locais como pracas e cruzamentos podem nao ter numero.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>20A6E54E-E357-928E-AAB1-1F3C4E9C031C</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>EED0CF66-89E4-1A50-D5DE-74C323F6A60D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_localizacao_bairro" id="6012A235-DE0C-994C-F012-9C2B23732A7E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>87A44699-7D29-8552-44CC-9EC4CE599FC3</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>23F5BC8B-AB58-6816-B8E7-1AD1EC4C747C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_nom_bairro</notNullConstraintName>
+</Column>
+<Column name="nom_localizacao_cidade" id="3297ACA8-2985-6B75-D884-E05497958FA2">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>BD0EDE95-35A4-D8A0-1458-A8CBCFF455AB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>23F5BC8B-AB58-6816-B8E7-1AD1EC4C747C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_nom_cidade</notNullConstraintName>
+</Column>
+<Column name="sig_localizacao_uf" id="EEA981A2-085A-AA96-884D-350CE3157E91">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C2130289-2E19-2528-9034-86A4E95687CD</importedID>
+<constraintName>ck_localizacao_uf</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>1C26A7CA-2CFA-8E64-A936-CF73A7A26C33</domain>
+<listOfValues>
+<valueDef value="AC" description=""/>
+<valueDef value="AL" description=""/>
+<valueDef value="AM" description=""/>
+<valueDef value="AP" description=""/>
+<valueDef value="BA" description=""/>
+<valueDef value="CE" description=""/>
+<valueDef value="DF" description=""/>
+<valueDef value="ES" description=""/>
+<valueDef value="GO" description=""/>
+<valueDef value="MA" description=""/>
+<valueDef value="MG" description=""/>
+<valueDef value="MS" description=""/>
+<valueDef value="MT" description=""/>
+<valueDef value="PA" description=""/>
+<valueDef value="PB" description=""/>
+<valueDef value="PE" description=""/>
+<valueDef value="PI" description=""/>
+<valueDef value="PR" description=""/>
+<valueDef value="RJ" description=""/>
+<valueDef value="RN" description=""/>
+<valueDef value="RO" description=""/>
+<valueDef value="RR" description=""/>
+<valueDef value="RS" description=""/>
+<valueDef value="SC" description=""/>
+<valueDef value="SE" description=""/>
+<valueDef value="SP" description=""/>
+<valueDef value="TO" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_sig_uf</notNullConstraintName>
+</Column>
+<Column name="num_localizacao_cep" id="8FCB90F4-00B7-A948-9EF5-9DE82E8C1AA0">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: o local pode nao ter CEP conhecido.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5A4B0D13-DDA1-147C-4151-D5EC97C8C33E</importedID>
+<constraintName>ck_localizacao_cep</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>C67D285A-B4C7-125E-E608-C6E27DA59D1D</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(num_localizacao_cep, &apos;^[0-9]{8}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="des_localizacao_referencia" id="6586039B-DCA1-4B6B-1BA0-FEEE7B70AE24">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: complemento para identificar o ponto.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>EB3C1BFA-5325-5740-EB10-3624178623FE</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>6ADD5616-A40F-8B8A-00E0-BE82AAE37716</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="num_localizacao_latitude" id="F7E122E4-C866-96F3-748B-F66FCBB09EA2">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Coordenada em graus decimais, sistema WGS84, o mesmo do GPS e do OpenStreetMap. A faixa do CHECK corresponde a extensao do territorio brasileiro e barra coordenadas invertidas.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>4330D2BF-DD61-EC84-85D6-7B1EBA92B1F7</importedID>
+<constraintName>ck_localizacao_lat</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E1B8FF2D-726C-2F0F-F294-C0C260E13367</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_num_latitude</notNullConstraintName>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>-34.0</beginValue>
+<endValue>6.0</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="num_localizacao_longitude" id="F8069AEB-92BD-ADB7-A1D5-F2560E9AF256">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Coordenada em graus decimais, sistema WGS84.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>579D1F57-AC8F-C7CB-5723-596BBF494E68</importedID>
+<constraintName>ck_localizacao_lon</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>1361645F-1C23-E685-68D2-AA1E83A8CA9F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_loc_num_longitude</notNullConstraintName>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>-74.0</beginValue>
+<endValue>-34.0</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4F5FA2DC-FAC5-DF37-2651-DDC97C8F652F" name="pk_localizacao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>26918850-B4CF-53CB-F2F6-960243BEBEBE</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C4192B11-856C-7A8B-262D-5DAB1D86A7A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0C123C24-6709-5BB8-B179-B2C7E3D201F3" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_localizacao_coord">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>9576C966-593D-E685-6D21-B40B00215702</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7E122E4-C866-96F3-748B-F66FCBB09EA2"/>
+<colUsage columnID="F8069AEB-92BD-ADB7-A1D5-F2560E9AF256"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3FAC5045-0B99-9BDB-9A88-75D749855ACA" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_localizacao_bairro">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DE143175-4509-0E12-41C5-82E3105DE3E5</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3297ACA8-2985-6B75-D884-E05497958FA2"/>
+<colUsage columnID="6012A235-DE0C-994C-F012-9C2B23732A7E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

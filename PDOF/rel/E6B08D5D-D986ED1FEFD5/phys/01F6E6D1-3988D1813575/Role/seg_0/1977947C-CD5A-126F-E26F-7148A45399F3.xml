@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<RoleOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.RoleOraclev10g" name="RL_PDOF_SUPORTE" directorySegmentName="seg_0" id="1977947C-CD5A-126F-E26F-7148A45399F3">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:32 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<roles>RL_PDOF_CONSULTA</roles>
+<permissions>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions54" id="1005DAE6-F0D8-6144-3380-96803884921D">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>48832D17-2B4F-1D22-AF6E-C1971DC0A501</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions55" id="F1378954-5928-A6B9-8986-F88F45BB1508">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>89F5237F-C24D-E81A-03BF-D8A54BFD685A</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions56" id="2F5BE7E6-C89F-7679-517D-541E7CB883AB">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>14A750E7-0C8B-3F22-D363-C2D59E3F6322</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions57" id="ECB0420F-8FF3-DFD5-CC41-531E5FDF4A85">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions58" id="6AB1214B-6B36-EE02-685B-CACBB7FB9A10">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions59" id="320B7A81-50EA-B4D9-ADC5-27724200FD04">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions60" id="0FC8390E-B4EF-70D2-1545-89E0F30FBC4D">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>96876948-C26E-BD2D-0F4A-97695DD80954</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions61" id="F21B6218-0A2E-90CB-54AA-798B71CEFC07">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>CED7D15C-6201-5FF3-E2D3-13368BEE61E0</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions62" id="827FF8B9-5647-DD88-E8CC-12049A3CE75B">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>88AB4242-513B-8808-0C8E-5958E7BDE12C</table>
+</Permission>
+<Permission class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PermissionsOraclev10g" name="Permissions63" id="9A8C6257-C1B9-4FBB-B4BC-3CBF86814435">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<privileges>SELECT</privileges>
+<table>3AAA83A4-487D-D7A4-5469-338C5F92AE5A</table>
+</Permission>
+</permissions>
+</RoleOraclev10g>

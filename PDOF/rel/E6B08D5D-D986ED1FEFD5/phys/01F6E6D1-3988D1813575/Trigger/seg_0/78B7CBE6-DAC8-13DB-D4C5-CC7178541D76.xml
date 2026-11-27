@@ -1,0 +1,36 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_usuario_biu" directorySegmentName="seg_0" id="78B7CBE6-DAC8-13DB-D4C5-CC7178541D76">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+    v_perfil   SCH_PDOF_001.tb_perfil.sig_perfil%TYPE;
+    v_vinculos NUMBER;
+BEGIN
+    SELECT sig_perfil INTO v_perfil
+      FROM SCH_PDOF_001.tb_perfil
+     WHERE cod_perfil = :NEW.cod_perfil;
+    IF v_perfil = 'GESTOR' AND :NEW.num_usuario_cpf IS NULL THEN
+        RAISE_APPLICATION_ERROR(-20020, 'Gestor deve possuir CPF.');
+    END IF;
+    IF UPDATING AND v_perfil <> 'GESTOR' THEN
+        SELECT COUNT(*) INTO v_vinculos
+          FROM SCH_PDOF_001.tb_gestor_orgao
+         WHERE cod_usuario = :NEW.cod_usuario
+           AND (dat_gestor_orgao_fim IS NULL OR dat_gestor_orgao_fim >= TRUNC(SYSDATE));
+        IF v_vinculos > 0 THEN
+            RAISE_APPLICATION_ERROR(-20021,
+                'Encerre as lotacoes vigentes do gestor antes de alterar o perfil.');
+        END IF;
+    END IF;
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        RAISE_APPLICATION_ERROR(-20019, 'Perfil informado nao cadastrado.');
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>B6E6D9EF-E0F7-63F9-955C-FE427D965A4F, 2DCD45F0-FDCC-D943-9828-B91F1D43FE88</columns>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+</TriggerOraclev10g>

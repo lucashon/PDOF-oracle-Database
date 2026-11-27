@@ -1,0 +1,328 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A3371819-48C5-A049-98C4-6FA0ED9672F7" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Barreira de acessibilidade registrada por um cidadao. Encerramento por status. A exclusao fisica e impedida quando existem dependentes (FKs sem cascata), preservando a trilha de atendimento.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>80D36802-D3C2-929D-B26C-38F0B2866CE1</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_ocorrencia" id="91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F1CD98CC-D628-ABC1-B38A-6EC6F6D5F54D</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_cod</notNullConstraintName>
+</Column>
+<Column name="num_ocorrencia_protocolo" id="A942DC30-F4E1-CD46-E492-53D352B74DE9">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Formato PDOF-AAAA-NNNNNNNNNNNN: ano do registro e sequencial global de 12 digitos, sem reinicio anual. Gerado por tg_ocorrencia_bi quando nao informado, com seq_protocolo NOCYCLE.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>8AA7C294-EA19-38F9-6020-56D70B53B384</importedID>
+<constraintName>ck_ocorrencia_protocolo</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>B6478EF5-0EC8-CCC9-9F34-16C08D71A7FA</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(num_ocorrencia_protocolo, &apos;^PDOF-[0-9]{4}-[0-9]{12}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_num_protocolo</notNullConstraintName>
+</Column>
+<Column name="cod_usuario" id="D8078AE2-5BB8-CF2A-6814-14E1E78CFCAC">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Autor. Quando a ocorrencia e registrada pela conta de um usuario cadastrado, tg_ocorrencia_bi grava o codigo dessa conta (USER), impedindo registro em nome de outra pessoa.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>E6125080-618E-5994-7701-854A40EC5615</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="F040ED1F-F91B-EE69-F6D5-8D3D6F60D1A9" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="cod_categoria" id="CE002654-6549-9121-8711-DD13DC9CCB03">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5FC3A326-4799-DABC-899E-23C0291D217A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_cod_categoria</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="AA78DB39-AB3A-A12B-DCA2-F75A9FD536DE" referredColumn="1DBC13CD-3A0B-490C-B8CB-AEA6143DFA5B"/>
+</associations>
+</Column>
+<Column name="cod_localizacao" id="91656EA3-560F-91F2-3532-338732A4BD71">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5B6008C3-4C7E-FB51-3BDB-76B4F471DEF0</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_cod_localizacao</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="3E2D6A67-42F2-4B56-F5ED-532948C090A8" referredColumn="C4192B11-856C-7A8B-262D-5DAB1D86A7A2"/>
+</associations>
+</Column>
+<Column name="cod_status_atual" id="02886C1D-3385-E98C-8343-CBA46B490B52">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Status vigente. Toda ocorrencia nasce REGISTRADA (tg_ocorrencia_bi). tg_ocorrencia_aiu registra a abertura e cada alteracao no historico, com o usuario da conta conectada.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>2550779E-3360-286C-A86A-BD96A7FBBCB0</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>B47797F5-58B0-FAF7-8DB8-F822AF16C252</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_cod_status_atual</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="3B0E248C-0CD5-871E-3825-3911C2CD0986" referredColumn="2C8ABE38-5D37-1D1B-1E41-B8DE6BF8B49F"/>
+</associations>
+</Column>
+<Column name="nom_ocorrencia_titulo" id="12BD79EC-967A-9C5C-EECD-A71751F8047B">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6E6B1A98-0D4F-E33B-4B69-46C8A05DDF74</importedID>
+<constraintName>ck_ocorrencia_titulo</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F483B0FA-F5AB-6735-5F7B-4551AEDF1131</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="TRIM(nom_ocorrencia_titulo) IS NOT NULL AND LENGTH(TRIM(nom_ocorrencia_titulo)) &gt;= 10"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_nom_titulo</notNullConstraintName>
+</Column>
+<Column name="des_ocorrencia" id="2A044585-FA0C-1A0A-9863-AD02DA5B6780">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>E85A45C1-58D1-EF2B-2C1D-3E70A02EC13D</importedID>
+<constraintName>ck_ocorrencia_descricao</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>7DC01FC6-6C5F-878E-FC48-4DD31D7C79B0</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="TRIM(des_ocorrencia) IS NOT NULL AND LENGTH(TRIM(des_ocorrencia)) &gt;= 20"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_des</notNullConstraintName>
+</Column>
+<Column name="num_ocorrencia_severidade" id="9B751920-E28D-044D-1944-F7C09352AD01">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Escala 1 (baixa) a 5 (impede totalmente a circulacao). Usada na priorizacao pelo gestor.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D046AC7A-7CD6-89F8-BD81-D0EF1D1C4134</importedID>
+<constraintName>ck_ocorrencia_severid</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>588E13F0-7094-1A95-74CE-113F279014E5</domain>
+<defaultValue>3</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_num_severidade</notNullConstraintName>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>5</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="ind_ocorrencia_anonima" id="45B20EF6-B9A5-5A39-4065-5BDDA28DA484">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[S = a identidade do autor nao e exibida publicamente, mas permanece registrada para auditoria.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>996391A3-613E-8CDF-97A9-28FCD85331B7</importedID>
+<constraintName>ck_ocorrencia_anonima</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>D50253C1-5360-D1DD-A39E-7D87797EF54E</domain>
+<listOfValues>
+<valueDef value="N" description=""/>
+<valueDef value="S" description=""/>
+</listOfValues>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_ind_anonima</notNullConstraintName>
+</Column>
+<Column name="dat_ocorrencia_registro" id="BC607A2F-48B8-8E93-8067-0A39488C1648">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>1BAC947F-58FD-BE0B-7E41-8E97878D8AA5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_oco_dat_registro</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8CA98141-68B2-82D5-0772-148DA17C2704" name="pk_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>73A7E5D1-9920-D417-4E19-A47A8BA01FEC</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="162B1970-20CB-7922-C5A1-D8809394D8FD" name="uk_ocorrencia_protocolo">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D1EE3D69-CCE0-AE16-F7D2-AA1E47F155AE</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A942DC30-F4E1-CD46-E492-53D352B74DE9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A1EF828C-D2CB-CCE4-22C7-307A1079FED8" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_ocorrencia_usuario">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>65D94CD2-4A30-9A33-44B1-E20E9667813A</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D8078AE2-5BB8-CF2A-6814-14E1E78CFCAC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BA48B1ED-44BE-22F1-03FA-11B63744F527" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_ocorrencia_categ">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>26E49C55-5A0A-3808-55BF-100874810ED0</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CE002654-6549-9121-8711-DD13DC9CCB03"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F04FF23A-85F7-9813-4B61-CC3CE7EE35C8" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_ocorrencia_localiz">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5D7C23B1-199A-DB15-6A72-746069D8C4A8</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="91656EA3-560F-91F2-3532-338732A4BD71"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8F1393AA-0027-CFAB-42F4-BC788E4F13FC" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_ocorrencia_status">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5ACC2B36-E4FA-E89C-FBB3-B06EDDA3CF46</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02886C1D-3385-E98C-8343-CBA46B490B52"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0E734842-59A6-A49B-CE27-EAC98BB60237" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_ocorrencia_data">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3D0E5535-E239-75F1-3B63-703912D2FEAB</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BC607A2F-48B8-8E93-8067-0A39488C1648"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9E43C5EB-A08C-A2F3-C4C9-E5CB310AF1C0" name="fk_ocorrencia_categoria">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CE002654-6549-9121-8711-DD13DC9CCB03"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="94063B1C-C17C-D62C-6886-A903ABE48C32" name="fk_ocorrencia_localiz">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="91656EA3-560F-91F2-3532-338732A4BD71"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2212D91-6DFD-1BA1-C94E-978E1489AC04" name="fk_ocorrencia_status">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02886C1D-3385-E98C-8343-CBA46B490B52"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="46207485-E5BE-54EA-443A-0F6854209EAE" name="fk_ocorrencia_usuario">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D8078AE2-5BB8-CF2A-6814-14E1E78CFCAC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

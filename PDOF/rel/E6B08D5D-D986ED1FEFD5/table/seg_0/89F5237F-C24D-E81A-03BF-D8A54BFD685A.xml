@@ -1,0 +1,170 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="89F5237F-C24D-E81A-03BF-D8A54BFD685A" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_orgao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Orgao ou secretaria publica apta a receber o encaminhamento de ocorrencias.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C4807AE2-2C4A-0629-7958-2AFF8A0C04D7</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_orgao" id="13BCEE85-9B98-3553-BC00-EF560675E2D1">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C582DCFF-0D26-E8F3-102B-53D3E10D3FD5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_org_cod</notNullConstraintName>
+</Column>
+<Column name="nom_orgao" id="6348BD96-FCD8-DE9C-B7DC-03C1CE998C09">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>2FD2E734-11A1-18D4-30BD-21F2D8EE08C9</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F483B0FA-F5AB-6735-5F7B-4551AEDF1131</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_org_nom</notNullConstraintName>
+</Column>
+<Column name="sig_orgao" id="FDA75416-6C05-EA2B-7170-EB4B3176F197">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>9E14E13E-70B3-F9DF-2335-6B208C50141F</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9A03C782-C499-D3E9-0239-9E1218AA2E15</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_org_sig</notNullConstraintName>
+</Column>
+<Column name="des_orgao_esfera" id="B284E247-58C6-F19A-717E-C236D810DD10">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D6B044BC-6A67-9170-9760-794934863798</importedID>
+<constraintName>ck_orgao_esfera</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>EED0CF66-89E4-1A50-D5DE-74C323F6A60D</domain>
+<listOfValues>
+<valueDef value="ESTADUAL" description=""/>
+<valueDef value="FEDERAL" description=""/>
+<valueDef value="MUNICIPAL" description=""/>
+</listOfValues>
+<defaultValue>&apos;MUNICIPAL&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_org_des_esfera</notNullConstraintName>
+</Column>
+<Column name="des_orgao_email" id="0AB2FA91-03CD-3F2B-37C3-47CC915DABC8">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>FDA48259-3A5B-DC15-C723-C1FBC499D483</importedID>
+<constraintName>ck_orgao_email</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F483B0FA-F5AB-6735-5F7B-4551AEDF1131</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(des_orgao_email, &apos;^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_org_des_email</notNullConstraintName>
+</Column>
+<Column name="num_orgao_telefone" id="7E8588DF-A1F9-3B4B-3778-DB17E0D156C3">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: o contato oficial pode ocorrer exclusivamente por e-mail.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D1F1FFA3-FDA8-0221-2C26-1C52E81A72E1</importedID>
+<constraintName>ck_orgao_telefone</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="REGEXP_LIKE(num_orgao_telefone, &apos;^[0-9]{10,11}$&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ind_orgao_ativo" id="B8B81566-EF82-A7F0-7B24-4785C7FBA80D">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>847E2814-0382-A592-B739-D20058E44D87</importedID>
+<constraintName>ck_orgao_ativo</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>D50253C1-5360-D1DD-A39E-7D87797EF54E</domain>
+<listOfValues>
+<valueDef value="N" description=""/>
+<valueDef value="S" description=""/>
+</listOfValues>
+<defaultValue>&apos;S&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_org_ind_ativo</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B275F27A-8865-1035-2C66-48AD315D3226" name="pk_orgao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6E256024-7B9C-0EA3-CFB7-5419E2C82E5A</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="13BCEE85-9B98-3553-BC00-EF560675E2D1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3E01E968-CA53-CAC7-9737-37FBF24D44D9" name="uk_orgao_nome">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>E216278F-D402-F614-6EF6-748A7E0D339A</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6348BD96-FCD8-DE9C-B7DC-03C1CE998C09"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FFE8FF52-3C5D-4A90-E8C5-6AFEB84B0496" name="uk_orgao_sigla">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>2899BE52-2173-B97B-899A-BF83D1F612A9</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FDA75416-6C05-EA2B-7170-EB4B3176F197"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

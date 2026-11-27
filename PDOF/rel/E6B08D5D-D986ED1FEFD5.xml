@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="E6B08D5D-F3A6-ACC7-9263-D986ED1FEFD5" mainViewID="439F6222-45DB-B6E3-9329-08AD6C176299">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:31:21 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>validacao.ddl</fileName>
+<pathName>C:\Users\2024014284\Downloads\validacao4</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>modelo_pdof_fase3.ddl</fileName>
+<pathName>C:\Users\2024014284\Downloads\scripts</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StorageDesignOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.StorageDesignOraclev20c" name="Oracle Database 21c" id="D539168F-6EEF-D75E-177F-CE897C27742C" siteID="01F6E6D1-21D0-CFBD-ABDD-3988D1813575" siteName="Oracle Database 21c" siteType="17">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:03 UTC</createdTime>
+<ownerDesignName>salvar</ownerDesignName>
+</StorageDesignOraclev20c>

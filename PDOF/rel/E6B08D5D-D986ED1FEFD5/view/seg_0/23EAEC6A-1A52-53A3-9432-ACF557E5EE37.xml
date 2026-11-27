@@ -1,0 +1,135 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="23EAEC6A-1A52-53A3-9432-ACF557E5EE37" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="vw_historico_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Linha do tempo publica da ocorrencia: transicoes de status e datas, sem identificar o gestor responsavel.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>EB04D1E4-1055-4D77-5D95-503614698411</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT h.cod_historico,
+       h.cod_ocorrencia,
+       o.num_ocorrencia_protocolo,
+       h.dat_historico_alteracao,
+       h.cod_status_anterior,
+       h.cod_status_novo,
+       sn.nom_status,
+       sn.ind_status_final
+  FROM SCH_PDOF_001.tb_historico_status  h
+  JOIN SCH_PDOF_001.tb_ocorrencia        o  ON o.cod_ocorrencia = h.cod_ocorrencia
+  JOIN SCH_PDOF_001.tb_status_ocorrencia sn ON sn.cod_status    = h.cod_status_novo]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_historico" id="8126708B-A415-0E20-5E55-AA69B50D5B1E">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (12)</dataType>
+<headerAlias>cod_historico</headerAlias>
+<reference>false</reference>
+<referencedColumn>0A2135BF-1C9B-6771-C95A-DFB43FB514B0</referencedColumn>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+<tableAlias>h</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_ocorrencia" id="241607AA-87AF-2C88-5743-4644CEEF8515">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (12)</dataType>
+<headerAlias>cod_ocorrencia</headerAlias>
+<reference>false</reference>
+<referencedColumn>F46F46BF-963F-46F7-1613-75BB50B34FE3</referencedColumn>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+<tableAlias>h</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_ocorrencia_protocolo" id="7969F4AD-992A-93FA-8A53-B1E9D0555199">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (22)</dataType>
+<headerAlias>num_ocorrencia_protocolo</headerAlias>
+<reference>false</reference>
+<referencedColumn>A942DC30-F4E1-CD46-E492-53D352B74DE9</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="dat_historico_alteracao" id="A9DC61BE-8A91-CEBB-92C7-990575BBF801">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>TIMESTAMP</dataType>
+<headerAlias>dat_historico_alteracao</headerAlias>
+<reference>false</reference>
+<referencedColumn>8FED553A-A791-F8F6-35AC-93F0BE703B95</referencedColumn>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+<tableAlias>h</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_status_anterior" id="8FBD756B-76D4-4229-FAA5-4554F86D32A8">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (3)</dataType>
+<headerAlias>cod_status_anterior</headerAlias>
+<reference>false</reference>
+<referencedColumn>3FA0DCDD-65F6-6527-2076-AECDABDB7417</referencedColumn>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+<tableAlias>h</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_status_novo" id="4E12D328-45CD-DCA0-9F11-2F310603D6BE">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (3)</dataType>
+<headerAlias>cod_status_novo</headerAlias>
+<reference>false</reference>
+<referencedColumn>AC4228D8-BCE0-8941-D5BC-0323CEE386BA</referencedColumn>
+<table>A5B5DA1E-35F7-715D-FAA5-3FF540B3B4B4</table>
+<tableAlias>h</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_status" id="31CE666B-FCD2-5F82-ADCF-3EB72CB955BA">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (40)</dataType>
+<headerAlias>nom_status</headerAlias>
+<reference>false</reference>
+<referencedColumn>E07CA4F5-1C54-4E9B-9D4B-0A8CB6231866</referencedColumn>
+<table>C012C081-101A-161A-D6E6-8B7CD38E5A1A</table>
+<tableAlias>sn</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ind_status_final" id="C2F40C02-D182-FBD0-21C6-644217A984BC">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>CHAR (1)</dataType>
+<headerAlias>ind_status_final</headerAlias>
+<reference>false</reference>
+<referencedColumn>11C6656A-DEEB-109E-C285-825CC7E3A7EF</referencedColumn>
+<table>C012C081-101A-161A-D6E6-8B7CD38E5A1A</table>
+<tableAlias>sn</tableAlias>
+<viewID>23EAEC6A-1A52-53A3-9432-ACF557E5EE37</viewID>
+</viewElement>
+</viewElements>
+</TableView>

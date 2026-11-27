@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3AAA83A4-487D-D7A4-5469-338C5F92AE5A" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_apoio_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Corroboracao colaborativa: "eu tambem enfrento esta barreira". Resolve o N:N entre USUARIO e OCORRENCIA - a chave primaria composta impede o apoio repetido.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>3561400E-449C-0A21-1484-2A1CD28916D4</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_usuario" id="40AD44A2-77B7-B6CF-1034-40BD122EB248">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>8EF1D594-D66B-7C58-57E0-19D767890326</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_apoio_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="411BB11C-1292-CDC8-9921-77EDA44B8F96" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="cod_ocorrencia" id="ECF045A4-0C56-A4D7-0043-3C47AE99CA35">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>32FAC68D-4D99-CAC7-CD74-61BE8338D8DB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_apoio_cod_ocorrencia</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="1FFD2B63-07F4-264A-E987-3B0084085ECF" referredColumn="91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5"/>
+</associations>
+</Column>
+<Column name="dat_apoio" id="D077EDCD-C05C-73EE-33D2-D7448112CB50">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>23ADEF4E-EFE9-AE92-C41B-9156EE55A0F5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_apoio_dat</notNullConstraintName>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="45A2A2E2-97CA-1A86-BFC3-CEC859A76BDF" name="pk_apoio_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>45318497-99CB-8DCF-D425-BAE4652017F0</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40AD44A2-77B7-B6CF-1034-40BD122EB248"/>
+<colUsage columnID="ECF045A4-0C56-A4D7-0043-3C47AE99CA35"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CDCB031F-E7D3-ADFB-359D-D2D2E916EA88" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_apoio_ocorrencia">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>FD331BDC-EF74-EF9C-2AEA-72B32A7F608F</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ECF045A4-0C56-A4D7-0043-3C47AE99CA35"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="829AFBE3-4D0D-8F90-5A2F-41D682A7D6A0" name="fk_apoio_ocorrencia">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ECF045A4-0C56-A4D7-0043-3C47AE99CA35"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6BFC24E9-647E-E636-E6F5-41E726C82BDE" name="fk_apoio_usuario">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40AD44A2-77B7-B6CF-1034-40BD122EB248"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

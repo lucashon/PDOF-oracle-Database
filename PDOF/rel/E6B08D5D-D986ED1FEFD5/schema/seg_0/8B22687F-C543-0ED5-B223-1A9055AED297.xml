@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SchemaObject class="oracle.dbtools.crest.model.design.relational.SchemaObject" name="USR_PDOF_CID_PAULO" directorySegmentName="seg_0" id="8B22687F-C543-0ED5-B223-1A9055AED297">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>360E25B2-9F44-0839-FF86-0F22EAC419BC</importedID>
+</SchemaObject>

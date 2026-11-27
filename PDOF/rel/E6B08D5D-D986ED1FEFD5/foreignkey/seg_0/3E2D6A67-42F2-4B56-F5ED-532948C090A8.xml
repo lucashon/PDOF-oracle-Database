@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="3E2D6A67-42F2-4B56-F5ED-532948C090A8" containerWithKeyObject="A3371819-48C5-A049-98C4-6FA0ED9672F7" localFKIndex="94063B1C-C17C-D62C-6886-A903ABE48C32" name="fk_ocorrencia_localiz">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>8B9BE4DF-BD7E-2BFA-3495-E458721DFB15</importedID>
+<referredTableLongName>SCH_PDOF_001.tb_localizacao</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E52B4740-1646-8BB7-167D-28FF824CF421</referredTableID>
+<keyObject>4F5FA2DC-FAC5-DF37-2651-DDC97C8F652F</keyObject>
+<referredKeyID>4F5FA2DC-FAC5-DF37-2651-DDC97C8F652F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_localizacao</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

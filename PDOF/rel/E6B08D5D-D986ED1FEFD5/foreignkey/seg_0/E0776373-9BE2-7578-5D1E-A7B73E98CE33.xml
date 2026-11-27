@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E0776373-9BE2-7578-5D1E-A7B73E98CE33" containerWithKeyObject="CED7D15C-6201-5FF3-E2D3-13368BEE61E0" localFKIndex="6EDB047F-BDFB-B775-7673-3A389D835CF7" name="fk_providencia_encam">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>31AC8E4E-333D-AD32-6032-75F09D795376</importedID>
+<referredTableLongName>SCH_PDOF_001.tb_encaminhamento</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>96876948-C26E-BD2D-0F4A-97695DD80954</referredTableID>
+<keyObject>4C89BD5D-926B-805C-5E10-E783F1EFC903</keyObject>
+<referredKeyID>4C89BD5D-926B-805C-5E10-E783F1EFC903</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_encaminhamento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

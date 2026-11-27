@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="17108E74-7016-E206-0ED8-70AD19454FB3" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="vw_meu_cadastro">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Dados da pessoa conectada (nom_usuario_login = USER). O cidadao atualiza nome, telefone, nascimento e a autodeclaracao de deficiencia por esta visao, sem acesso a tb_usuario.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>37F35FF4-9386-9D03-1BFB-6C247C66DBC6</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT u.nom_usuario,
+       u.des_usuario_email,
+       u.num_usuario_telefone,
+       u.dat_usuario_nascimento,
+       u.ind_usuario_pcd,
+       u.des_usuario_tipo_deficiencia,
+       u.des_usuario_situacao,
+       u.dat_usuario_cadastro
+  FROM SCH_PDOF_001.tb_usuario u
+ WHERE u.nom_usuario_login = USER]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_usuario" id="68CD88EE-5847-67DC-3F32-4B6D2B0054C4">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (120)</dataType>
+<headerAlias>nom_usuario</headerAlias>
+<reference>false</reference>
+<referencedColumn>634C579E-FA7C-5835-EE97-959B844450ED</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="des_usuario_email" id="C64027B3-6289-85AB-EECA-7574457B6823">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (150)</dataType>
+<headerAlias>des_usuario_email</headerAlias>
+<reference>false</reference>
+<referencedColumn>8A2BB2CD-E2DD-83BE-7173-D0850FCF5FD3</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_usuario_telefone" id="E0465739-3B4E-4545-CC62-0790B66F944E">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (15)</dataType>
+<headerAlias>num_usuario_telefone</headerAlias>
+<reference>false</reference>
+<referencedColumn>2FA78925-A917-0601-066E-C860F0964432</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="dat_usuario_nascimento" id="4036AF68-7DD6-8196-9207-3970D01951A4">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>DATE</dataType>
+<headerAlias>dat_usuario_nascimento</headerAlias>
+<reference>false</reference>
+<referencedColumn>91BF6026-6E72-186C-1522-A8F73FCDA463</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ind_usuario_pcd" id="1E0D0039-5CA3-D5C8-84E9-16EB7D7109A7">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>CHAR (1)</dataType>
+<headerAlias>ind_usuario_pcd</headerAlias>
+<reference>false</reference>
+<referencedColumn>6A5F2100-A76F-8A0E-5477-518147FE7720</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="des_usuario_tipo_deficiencia" id="C0C3F92E-2A30-2E43-B3BC-DCE3D1431898">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (15)</dataType>
+<headerAlias>des_usuario_tipo_deficiencia</headerAlias>
+<reference>false</reference>
+<referencedColumn>2A95C959-CBCA-6F60-A408-F8F079FC531D</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="des_usuario_situacao" id="DFA07248-662D-831E-C1ED-6E165E85F254">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (15)</dataType>
+<headerAlias>des_usuario_situacao</headerAlias>
+<reference>false</reference>
+<referencedColumn>F1E9D8B9-8807-706E-5493-D35EF8D37D25</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="dat_usuario_cadastro" id="BEDE7674-8650-7910-71AA-2834F7E61CDD">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>TIMESTAMP</dataType>
+<headerAlias>dat_usuario_cadastro</headerAlias>
+<reference>false</reference>
+<referencedColumn>2F6D0AB0-E659-0C74-7987-32A13F244A4E</referencedColumn>
+<table>9FDF38AA-DDF0-5937-BD2A-21DF610D5BF3</table>
+<tableAlias>u</tableAlias>
+<viewID>17108E74-7016-E206-0ED8-70AD19454FB3</viewID>
+</viewElement>
+</viewElements>
+</TableView>

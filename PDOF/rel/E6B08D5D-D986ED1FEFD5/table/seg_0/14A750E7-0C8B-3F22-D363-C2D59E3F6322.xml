@@ -1,0 +1,189 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="14A750E7-0C8B-3F22-D363-C2D59E3F6322" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_gestor_orgao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Lotacao do gestor: vinculo de um usuario de perfil GESTOR com um ou mais orgaos, com cargo, matricula e periodo. Resolve o N:N entre USUARIO e ORGAO e preserva o historico de lotacoes.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>E54A4F64-B8FC-1CF8-9D1D-BEFE8CDD4EDD</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_gestor_orgao" id="4EDFE994-A54F-1A39-88BF-6BC47C9D1A44">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>EF5B110F-225D-68FD-B4D2-2F94F271C3A9</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_gest_cod</notNullConstraintName>
+</Column>
+<Column name="cod_usuario" id="1E49D21A-76BC-5287-5532-E06C57116AED">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6086F666-A896-5A05-D23D-FB391225126B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_gest_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="8DD76429-B7D9-AD41-E7C2-58CB044FF4EF" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="cod_orgao" id="53583329-B2A8-C19E-B5FB-AD41E99DF37B">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>A0B103CB-16DF-7813-0433-DCC075929AA7</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_gest_cod_orgao</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="34C9841A-D8F9-A743-125F-A5E324715E89" referredColumn="13BCEE85-9B98-3553-BC00-EF560675E2D1"/>
+</associations>
+</Column>
+<Column name="des_gestor_orgao_cargo" id="E8561035-1E41-C35A-18C0-2CCFF6C99827">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>7213C86A-279E-AAF7-22D6-6CBD67DAD295</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>A5A919C5-6B12-EDCE-FD45-73FAAC1BA98C</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_gest_des_cargo</notNullConstraintName>
+</Column>
+<Column name="num_gestor_orgao_matricula" id="45C20BF5-E7E9-2A10-AB19-8CC757A70B37">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>507700A1-E69D-FF8F-1D72-39B323047764</importedID>
+<constraintName>ck_gestor_orgao_matric</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9A03C782-C499-D3E9-0239-9E1218AA2E15</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="TRIM(num_gestor_orgao_matricula) IS NOT NULL"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_gest_num_matricula</notNullConstraintName>
+</Column>
+<Column name="dat_gestor_orgao_inicio" id="87FCE2E9-415F-66B8-3087-AAC9EA64172A">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Inicio do vinculo. Vinculo vigente: inicio <= hoje e fim nulo ou >= hoje.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>239ED485-53AE-E1AE-8576-F024629C3F0A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B7EE6B33-D9CD-DB81-4983-7CBF0D8EF0E0</domain>
+<defaultValue>TRUNC(SYSDATE)</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_gest_dat_inicio</notNullConstraintName>
+</Column>
+<Column name="dat_gestor_orgao_fim" id="BAD5188B-7A47-0B6D-472E-2110DA7AB689">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo enquanto o vinculo estiver vigente; preenchido no encerramento da lotacao.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>1EAD9610-2945-B0D8-137A-ECF522068740</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B7EE6B33-D9CD-DB81-4983-7CBF0D8EF0E0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7DEA325A-D65D-3BD8-299B-C4FF2F5B8C78" name="pk_gestor_orgao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>4CC8D605-C165-900C-1829-8BC0F66D46E1</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4EDFE994-A54F-1A39-88BF-6BC47C9D1A44"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1BF6825E-DCE8-79C1-8279-9E63B10138DF" name="uk_gestor_orgao_vinculo">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5F856AE8-7428-D9A1-C317-C6E91035898A</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1E49D21A-76BC-5287-5532-E06C57116AED"/>
+<colUsage columnID="53583329-B2A8-C19E-B5FB-AD41E99DF37B"/>
+<colUsage columnID="87FCE2E9-415F-66B8-3087-AAC9EA64172A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="44C8A481-BA50-0763-1980-FE47EA7DE6BF" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_gestor_orgao_orgao">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>DB45D46D-FA13-18D6-69D0-DE74B615BBFC</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="53583329-B2A8-C19E-B5FB-AD41E99DF37B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3BFBC086-C75D-CD04-D882-CAD319DFBE70" name="fk_gestor_orgao_orgao">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="53583329-B2A8-C19E-B5FB-AD41E99DF37B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="84E044DF-1BEE-A4E6-1FC8-9AF576AC4D09" name="fk_gestor_orgao_usuario">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1E49D21A-76BC-5287-5532-E06C57116AED"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_gestor_orgao_periodo" directorySegmentName="seg_0" id="FF3099A6-D695-ABA6-A60D-89BDC1969525">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>D509FB65-6825-91E2-098C-7E2DE7A4C4CB</importedID>
+<rule><![CDATA[dat_gestor_orgao_fim IS NULL OR dat_gestor_orgao_fim >= dat_gestor_orgao_inicio]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableViewProxyOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TableViewProxyOraclev10g" name="vw_meu_cadastro" directorySegmentName="seg_0" id="17108E74-7016-E206-0ED8-70AD19454FB3">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<schemaObject>A8E6A71F-6BCC-212D-932C-ABB7D12F376E</schemaObject>
+<checkOption>true</checkOption>
+<checkOptionName>ck_vw_meu_cadastro</checkOptionName>
+</TableViewProxyOraclev10g>

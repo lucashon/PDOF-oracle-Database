@@ -1,0 +1,290 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="B1268D37-0130-A981-22EA-2EF0FF4390AD" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="vw_ocorrencias_pendentes">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Fila de atendimento do gestor. O criterio do que esta em aberto e definido uma vez so, no banco: prioriza severidade decrescente e data crescente.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6E4712E1-37EC-90D3-F801-E27860DC27A5</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT o.cod_ocorrencia,
+       o.num_ocorrencia_protocolo,
+       o.nom_ocorrencia_titulo,
+       o.des_ocorrencia,
+       o.num_ocorrencia_severidade,
+       o.dat_ocorrencia_registro,
+       c.cod_categoria,
+       c.nom_categoria,
+       st.cod_status,
+       st.nom_status,
+       st.num_status_ordem,
+       l.des_localizacao_logradouro,
+       l.num_localizacao_numero,
+       l.nom_localizacao_bairro,
+       l.nom_localizacao_cidade,
+       l.sig_localizacao_uf,
+       l.num_localizacao_latitude,
+       l.num_localizacao_longitude
+  FROM SCH_PDOF_001.tb_ocorrencia         o
+  JOIN SCH_PDOF_001.tb_categoria_barreira c  ON c.cod_categoria   = o.cod_categoria
+  JOIN SCH_PDOF_001.tb_status_ocorrencia  st ON st.cod_status     = o.cod_status_atual
+  JOIN SCH_PDOF_001.tb_localizacao        l  ON l.cod_localizacao = o.cod_localizacao
+ WHERE st.ind_status_final = 'N'
+ ORDER BY o.num_ocorrencia_severidade DESC,
+          o.dat_ocorrencia_registro ASC,
+          o.cod_ocorrencia ASC]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_ocorrencia" id="21AF3E59-1B2F-5036-6640-6B4E03C87EAE">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (12)</dataType>
+<headerAlias>cod_ocorrencia</headerAlias>
+<reference>false</reference>
+<referencedColumn>91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_ocorrencia_protocolo" id="A33806B6-B622-8643-EDA6-2263C0D3086C">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (22)</dataType>
+<headerAlias>num_ocorrencia_protocolo</headerAlias>
+<reference>false</reference>
+<referencedColumn>A942DC30-F4E1-CD46-E492-53D352B74DE9</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_ocorrencia_titulo" id="F5618761-1DC6-2FE7-262A-F236C268513E">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (150)</dataType>
+<headerAlias>nom_ocorrencia_titulo</headerAlias>
+<reference>false</reference>
+<referencedColumn>12BD79EC-967A-9C5C-EECD-A71751F8047B</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="des_ocorrencia" id="DB80A462-287D-C9A1-2D03-D4B1FD2106BC">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (4000)</dataType>
+<headerAlias>des_ocorrencia</headerAlias>
+<reference>false</reference>
+<referencedColumn>2A044585-FA0C-1A0A-9863-AD02DA5B6780</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_ocorrencia_severidade" id="ED962882-7EF9-A4C0-7B1C-9FB8D21A0EDE">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (1)</dataType>
+<headerAlias>num_ocorrencia_severidade</headerAlias>
+<reference>false</reference>
+<referencedColumn>9B751920-E28D-044D-1944-F7C09352AD01</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="dat_ocorrencia_registro" id="BE00AA4C-5605-8666-6C89-CA987A34D7EA">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>TIMESTAMP</dataType>
+<headerAlias>dat_ocorrencia_registro</headerAlias>
+<reference>false</reference>
+<referencedColumn>BC607A2F-48B8-8E93-8067-0A39488C1648</referencedColumn>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+<tableAlias>o</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_categoria" id="15B1BB96-F6A4-4EC2-2171-BF776891121A">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (3)</dataType>
+<headerAlias>cod_categoria</headerAlias>
+<reference>false</reference>
+<referencedColumn>1DBC13CD-3A0B-490C-B8CB-AEA6143DFA5B</referencedColumn>
+<table>E8A83DDA-6141-158A-15CA-51E8C53D8801</table>
+<tableAlias>c</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_categoria" id="26F3822E-72D8-1B1F-85A9-FCF09E93970F">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (80)</dataType>
+<headerAlias>nom_categoria</headerAlias>
+<reference>false</reference>
+<referencedColumn>6C0D18BC-8D96-240D-C014-C67963E1479D</referencedColumn>
+<table>E8A83DDA-6141-158A-15CA-51E8C53D8801</table>
+<tableAlias>c</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="cod_status" id="8DA72DC9-F4B0-9E3E-DA30-ECCCD8CD7A79">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (3)</dataType>
+<headerAlias>cod_status</headerAlias>
+<reference>false</reference>
+<referencedColumn>2C8ABE38-5D37-1D1B-1E41-B8DE6BF8B49F</referencedColumn>
+<table>C012C081-101A-161A-D6E6-8B7CD38E5A1A</table>
+<tableAlias>st</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_status" id="8F20FE80-6962-9514-BA9B-414EDE6FD619">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (40)</dataType>
+<headerAlias>nom_status</headerAlias>
+<reference>false</reference>
+<referencedColumn>E07CA4F5-1C54-4E9B-9D4B-0A8CB6231866</referencedColumn>
+<table>C012C081-101A-161A-D6E6-8B7CD38E5A1A</table>
+<tableAlias>st</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_status_ordem" id="CB7BF51D-CD08-4A7E-E8C0-CAE1412CBA7C">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (2)</dataType>
+<headerAlias>num_status_ordem</headerAlias>
+<reference>false</reference>
+<referencedColumn>43DCDA7C-3193-B2D3-CCC1-4CA1FDBD7C23</referencedColumn>
+<table>C012C081-101A-161A-D6E6-8B7CD38E5A1A</table>
+<tableAlias>st</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="des_localizacao_logradouro" id="14A3319D-613D-91B4-FD9A-AA1C6F8E6E73">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (150)</dataType>
+<headerAlias>des_localizacao_logradouro</headerAlias>
+<reference>false</reference>
+<referencedColumn>9234D271-E0FC-81B9-8DF3-2837585E5CEB</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_localizacao_numero" id="6954105F-4E0D-1F02-79EF-F3A4E86FF66A">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (10)</dataType>
+<headerAlias>num_localizacao_numero</headerAlias>
+<reference>false</reference>
+<referencedColumn>6650941A-4E98-7F47-95E1-F453B67057FD</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_localizacao_bairro" id="910EF8A5-0404-07FA-EFCB-00C1B2727FF5">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (100)</dataType>
+<headerAlias>nom_localizacao_bairro</headerAlias>
+<reference>false</reference>
+<referencedColumn>6012A235-DE0C-994C-F012-9C2B23732A7E</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="nom_localizacao_cidade" id="9718D987-71EF-1C46-F9EB-6F57FF3B06AE">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (100)</dataType>
+<headerAlias>nom_localizacao_cidade</headerAlias>
+<reference>false</reference>
+<referencedColumn>3297ACA8-2985-6B75-D884-E05497958FA2</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="sig_localizacao_uf" id="A4182608-58A6-D39C-C6FA-9702D268989C">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>CHAR (2)</dataType>
+<headerAlias>sig_localizacao_uf</headerAlias>
+<reference>false</reference>
+<referencedColumn>EEA981A2-085A-AA96-884D-350CE3157E91</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_localizacao_latitude" id="1FBB8BFE-0FAC-01D1-F18F-AE5194FAAAC5">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (10,7)</dataType>
+<headerAlias>num_localizacao_latitude</headerAlias>
+<reference>false</reference>
+<referencedColumn>F7E122E4-C866-96F3-748B-F66FCBB09EA2</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="num_localizacao_longitude" id="41BDD9BF-7745-2C04-D72A-9FCF338A8E48">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER (11,7)</dataType>
+<headerAlias>num_localizacao_longitude</headerAlias>
+<reference>false</reference>
+<referencedColumn>F8069AEB-92BD-ADB7-A1D5-F2560E9AF256</referencedColumn>
+<table>E52B4740-1646-8BB7-167D-28FF824CF421</table>
+<tableAlias>l</tableAlias>
+<viewID>B1268D37-0130-A981-22EA-2EF0FF4390AD</viewID>
+</viewElement>
+</viewElements>
+</TableView>

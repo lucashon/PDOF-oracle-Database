@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="tg_ocorrencia_aiu" directorySegmentName="seg_0" id="61CABB1F-7BDA-822A-4D52-73B027DFB78F">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:33 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+    v_usuario  SCH_PDOF_001.tb_usuario.cod_usuario%TYPE;
+    v_perfil   SCH_PDOF_001.tb_perfil.sig_perfil%TYPE;
+    v_situacao SCH_PDOF_001.tb_usuario.des_usuario_situacao%TYPE;
+    v_vinculos NUMBER;
+BEGIN
+    IF INSERTING THEN
+        v_usuario := :NEW.cod_usuario;
+    ELSIF :OLD.cod_status_atual = :NEW.cod_status_atual THEN
+        RETURN;
+    ELSE
+        BEGIN
+            SELECT u.cod_usuario, p.sig_perfil, u.des_usuario_situacao
+              INTO v_usuario, v_perfil, v_situacao
+              FROM SCH_PDOF_001.tb_usuario u
+              JOIN SCH_PDOF_001.tb_perfil  p ON p.cod_perfil = u.cod_perfil
+             WHERE u.nom_usuario_login = USER;
+        EXCEPTION
+            WHEN NO_DATA_FOUND THEN
+                RAISE_APPLICATION_ERROR(-20024,
+                    'A conta conectada nao pertence a um usuario cadastrado em tb_usuario.');
+        END;
+        IF v_perfil NOT IN ('GESTOR', 'ADMIN') OR v_situacao <> 'ATIVO' THEN
+            RAISE_APPLICATION_ERROR(-20025, 'Alteracao de status exige gestor/admin ativo.');
+        END IF;
+        IF v_perfil = 'GESTOR' THEN
+            SELECT COUNT(*) INTO v_vinculos
+              FROM SCH_PDOF_001.tb_gestor_orgao
+             WHERE cod_usuario = v_usuario
+               AND dat_gestor_orgao_inicio <= SYSDATE
+               AND (dat_gestor_orgao_fim IS NULL OR dat_gestor_orgao_fim >= TRUNC(SYSDATE));
+            IF v_vinculos = 0 THEN
+                RAISE_APPLICATION_ERROR(-20034,
+                    'Gestor sem lotacao vigente em orgao nao pode alterar status.');
+            END IF;
+        END IF;
+    END IF;
+
+    INSERT INTO SCH_PDOF_001.tb_historico_status
+        (cod_historico, cod_ocorrencia, cod_status_anterior, cod_status_novo,
+         cod_usuario, dat_historico_alteracao, des_historico_observacao)
+    VALUES
+        (SCH_PDOF_001.seq_historico_status.NEXTVAL, :NEW.cod_ocorrencia,
+         :OLD.cod_status_atual, :NEW.cod_status_atual, v_usuario,
+         SYSTIMESTAMP, 'Registro automatico da inclusao ou alteracao de status.');
+END;]]></body>
+<triggerTime>AFTER</triggerTime>
+<columns>02886C1D-3385-E98C-8343-CBA46B490B52</columns>
+<owner>53416C93-1EB8-DC94-78F7-192FE1B38742</owner>
+<table>A3371819-48C5-A049-98C4-6FA0ED9672F7</table>
+</TriggerOraclev10g>

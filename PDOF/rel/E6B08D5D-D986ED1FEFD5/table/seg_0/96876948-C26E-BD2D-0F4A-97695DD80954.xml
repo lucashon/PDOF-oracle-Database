@@ -1,0 +1,263 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="96876948-C26E-BD2D-0F4A-97695DD80954" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="tb_encaminhamento">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Envio da ocorrencia ao orgao competente. Resolve o relacionamento N:N entre OCORRENCIA e ORGAO e admite reencaminhamento quando o orgao recusa por incompetencia.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6C3388E4-2C88-8740-C14C-4F0828FF1590</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_encaminhamento" id="C8AB9B55-DEF5-ACC0-20B2-80B17BEB52D4">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>CFF16A22-601F-C9DC-CD58-0487CAF249DA</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_cod</notNullConstraintName>
+</Column>
+<Column name="cod_ocorrencia" id="BDAF22E5-C132-75C0-9491-910F309653B9">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>26544625-B17A-148D-B132-150EBBBB071E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_cod_ocorrencia</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="1474C5F7-9158-AC41-539E-4DB7E420C92E" referredColumn="91F7EB8C-5AD7-6706-59E3-5D0DB104C7B5"/>
+</associations>
+</Column>
+<Column name="cod_orgao" id="446B4186-A94C-A03C-63C4-7A1A06B02E7E">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B8AAB171-0A89-8B37-C1D4-E9CDBF9D15B6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_cod_orgao</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="61AB26E2-B759-507C-E66F-0CAA65C40DF7" referredColumn="13BCEE85-9B98-3553-BC00-EF560675E2D1"/>
+</associations>
+</Column>
+<Column name="cod_usuario" id="0F461EFB-290E-7A21-8C2B-7AB7A39C7B9A">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F48F2BF5-C9F7-E377-6B73-943EF0ECA745</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>E106CBAA-D963-CC90-E076-5DD546F21839</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_cod_usuario</notNullConstraintName>
+<associations>
+<colAssociation fkAssociation="24AEBB49-F2DB-86B0-F162-CEF7A2BAF0FA" referredColumn="4DEB7774-DB27-03FB-821F-10D751371B5E"/>
+</associations>
+</Column>
+<Column name="dat_encaminhamento" id="B2F7D359-EAE9-1AD1-D07D-991F1F99CA9C">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>5C681FF3-C529-91BA-C50F-B6E048CFE9D0</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_dat</notNullConstraintName>
+</Column>
+<Column name="dat_encaminhamento_prazo" id="4CD9A3C3-77F4-6DD9-15F0-894A1154A284">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Opcional: o prazo pode ser desconhecido no momento do encaminhamento.]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>1C0B3772-1A6C-FD3D-7B0A-37C083953F24</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>B7EE6B33-D9CD-DB81-4983-7CBF0D8EF0E0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="des_encaminhamento_situacao" id="ADC727A4-ED29-78CE-1826-7AD8C4134947">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>8A5E12E6-8EB2-78A7-F3A9-80C1CA59860F</importedID>
+<constraintName>ck_encaminhamento_situ</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>51459BBB-D3BF-73EA-945C-85903E481D44</domain>
+<listOfValues>
+<valueDef value="ACEITO" description=""/>
+<valueDef value="CONCLUIDO" description=""/>
+<valueDef value="PENDENTE" description=""/>
+<valueDef value="RECUSADO" description=""/>
+</listOfValues>
+<defaultValue>&apos;PENDENTE&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_des_situacao</notNullConstraintName>
+</Column>
+<Column name="des_encaminhamento_motivo" id="C4FBE168-40CD-357E-0798-E1D74C782EF5">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>38C52742-E020-F644-C05C-57E9C0DEB5AE</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C0AD51D4-6FCD-EEEF-0EA0-4842B173818D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<notNullConstraintName>nn_enc_des_motivo</notNullConstraintName>
+</Column>
+<Column name="dat_encaminhamento_retorno" id="25A1A268-77D7-BF72-D266-25BB0ADF32EA">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo enquanto PENDENTE; obrigatorio nos demais estados (ck_encaminhamento_parec).]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>F0111336-AC2B-C552-7C67-2E34177205EE</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<domain>A2872B6B-987D-D459-D7CC-A773C519F523</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="des_encaminhamento_parecer" id="9166408A-03F1-1A99-BB2E-616168CD2818">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nulo enquanto PENDENTE; obrigatorio nos demais estados (ck_encaminhamento_parec).]]></commentInRDBMS>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>B26A05AC-FF3F-E7BA-6ADC-5B202C7D7EDB</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C0AD51D4-6FCD-EEEF-0EA0-4842B173818D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4C89BD5D-926B-805C-5E10-E783F1EFC903" name="pk_encaminhamento">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>05445216-2D93-8085-C1F0-4C0D992E6040</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C8AB9B55-DEF5-ACC0-20B2-80B17BEB52D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8C48818F-344C-245D-9877-4A9223CE3DC5" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_encaminhamento_oco">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>A5240647-60E0-0D6B-B58D-5FE1C2E24A11</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BDAF22E5-C132-75C0-9491-910F309653B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="76025B3B-BA57-E4ED-A7D0-836FEA4DFB0D" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_encaminhamento_org">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>87A829D5-8418-D79F-7067-2F1B2346BC4C</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="446B4186-A94C-A03C-63C4-7A1A06B02E7E"/>
+<colUsage columnID="ADC727A4-ED29-78CE-1826-7AD8C4134947"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A00284D4-A5D6-BD2F-D2AC-6064F43B9727" schemaObject="A8E6A71F-6BCC-212D-932C-ABB7D12F376E" name="idx_encaminhamento_usu">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>C080F96C-6455-C4B7-2013-113366BB01FC</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0F461EFB-290E-7A21-8C2B-7AB7A39C7B9A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1679FCB7-FBDA-7E3D-8C6A-C6F4EE3166C7" name="fk_encaminhamento_ocorr">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BDAF22E5-C132-75C0-9491-910F309653B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8274C9D9-C8AD-4338-5B41-59F7593D7FA3" name="fk_encaminhamento_orgao">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="446B4186-A94C-A03C-63C4-7A1A06B02E7E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8B6B6918-D351-3A76-4166-481D02FA6972" name="fk_encaminhamento_usu">
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0F461EFB-290E-7A21-8C2B-7AB7A39C7B9A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_encaminhamento_retor" directorySegmentName="seg_0" id="AA8BF641-E1BA-EEBC-1BBC-6156B24BD3E9">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>6B5AD4A7-7221-B2D2-EEFB-30F153ACDC62</importedID>
+<rule><![CDATA[dat_encaminhamento_retorno IS NULL OR dat_encaminhamento_retorno >= dat_encaminhamento]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_encaminhamento_parec" directorySegmentName="seg_0" id="976D58A4-D580-8DD9-3052-4F967AAD3776">
+<sourceDDLFile>modelo_pdof_fase3.ddl</sourceDDLFile>
+<createdBy>2024014284</createdBy>
+<createdTime>2026-11-17 01:33:36 UTC</createdTime>
+<ownerDesignName>PDOF</ownerDesignName>
+<importedID>789564D6-4445-2B83-A5F6-AC16A75B3053</importedID>
+<rule><![CDATA[(des_encaminhamento_situacao = 'PENDENTE' AND dat_encaminhamento_retorno IS NULL) OR (des_encaminhamento_situacao <> 'PENDENTE' AND dat_encaminhamento_retorno IS NOT NULL AND des_encaminhamento_parecer IS NOT NULL)]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>
